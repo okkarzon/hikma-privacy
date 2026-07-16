@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privatlivspolitik · Hikma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0F5F4F;
+    --green-deep:#0A4438;
+    --gold:#D4B77D;
+    --mint:#CDE5D9;
+    --paper:#FBFAF7;
+    --ink:#1D2B26;
+    --ink-soft:#4A5C56;
+    --rule:#E2E8E4;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.65;
+  }
+  header{
+    background:var(--green-deep);
+    color:var(--mint);
+    padding:44px 24px 36px;
+  }
+  .wrap{max-width:720px;margin:0 auto;}
+  .brand{
+    font-family:'Lora',Georgia,serif;
+    font-style:italic;
+    font-weight:600;
+    font-size:34px;
+    color:var(--gold);
+    margin:0 0 6px;
+    letter-spacing:.01em;
+  }
+  header h1{
+    font-family:'Lora',Georgia,serif;
+    font-weight:400;
+    font-size:20px;
+    margin:0;
+    color:#fff;
+  }
+  .meta{
+    margin-top:18px;
+    font-size:14px;
+    color:rgba(205,229,217,.75);
+  }
+  .langbar{
+    border-bottom:1px solid var(--rule);
+    background:#fff;
+    padding:0 24px;
+    position:sticky;top:0;z-index:5;
+  }
+  .langbar .wrap{display:flex;gap:4px;}
+  .langbtn{
+    appearance:none;border:0;background:none;
+    font:inherit;font-size:14px;font-weight:500;
+    color:var(--ink-soft);
+    padding:14px 14px 11px;
+    border-bottom:3px solid transparent;
+    cursor:pointer;
+  }
+  .langbtn[aria-selected="true"]{color:var(--green);border-bottom-color:var(--gold);}
+  .langbtn:focus-visible{outline:2px solid var(--green);outline-offset:-4px;}
+  main{padding:8px 24px 72px;}
+  section[hidden]{display:none;}
+  h2{
+    font-family:'Lora',Georgia,serif;
+    font-weight:600;
+    font-size:22px;
+    color:var(--green);
+    margin:44px 0 2px;
+    padding-top:22px;
+    border-top:1px solid var(--rule);
+  }
+  h2:first-of-type{border-top:0;padding-top:0;margin-top:34px;}
+  h3{font-size:16px;font-weight:600;margin:26px 0 4px;color:var(--ink);}
+  p{margin:12px 0;color:var(--ink-soft);}
+  li{margin:7px 0;color:var(--ink-soft);}
+  ul{padding-left:22px;}
+  strong{color:var(--ink);font-weight:600;}
+  .lead{font-size:18px;color:var(--ink);}
+  a{color:var(--green);text-decoration-color:var(--gold);text-underline-offset:3px;}
+  .callout{
+    background:#fff;
+    border:1px solid var(--rule);
+    border-left:3px solid var(--gold);
+    border-radius:2px;
+    padding:16px 18px;
+    margin:22px 0;
+  }
+  .callout p{margin:6px 0;}
+  footer{
+    border-top:1px solid var(--rule);
+    padding:26px 24px 60px;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
+  @media (max-width:520px){
+    body{font-size:16px;}
+    .brand{font-size:28px;}
+    header{padding:34px 20px 28px;}
+    main{padding:8px 20px 56px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <p class="brand">Hikma</p>
+    <h1 id="pagetitle">Privatlivspolitik</h1>
+    <p class="meta" id="pagemeta">Gældende fra 16. juli 2026</p>
+  </div>
+</header>
+
+<nav class="langbar">
+  <div class="wrap" role="tablist" aria-label="Sprog / Language">
+    <button class="langbtn" id="tab-da" role="tab" aria-selected="true" aria-controls="da">Dansk</button>
+    <button class="langbtn" id="tab-en" role="tab" aria-selected="false" aria-controls="en">English</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ DANSK ============ -->
+<section id="da" role="tabpanel" aria-labelledby="tab-da">
+
+  <p class="lead">Hikma er en islamisk følgesvend-app med bønnetider, Qibla-retning, Quran-lyd, dua og dhikr, quiz, hijri-kalender og AI-chat. Denne politik beskriver, hvilke oplysninger appen behandler, hvorfor, og hvad du kan gøre ved det.</p>
+
+  <p>Hikma udvikles og drives af en enkelt privat udvikler. Der sælges ikke data, og der vises ikke reklamer.</p>
+
+  <h2>Hvem er dataansvarlig</h2>
+  <p>Omar Karzon<br>
+  Danmark<br>
+  Kontakt: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
+
+  <h2>Hvilke oplysninger behandles</h2>
+
+  <h3>Placering</h3>
+  <p>Appen beder om adgang til din omtrentlige eller præcise placering for at kunne beregne <strong>bønnetider</strong> og <strong>Qibla-retningen</strong>. Uden placering kan disse funktioner ikke fungere.</p>
+  <p>Du kan afvise adgangen. Så bruger appen en standardplacering, og tiderne vil ikke være præcise for dig.</p>
+
+  <h3>Konto</h3>
+  <p>Du kan bruge Hikma <strong>uden</strong> at oprette en konto. Vælger du at oprette en, sker det med <strong>e-mail og adgangskode</strong> via Google Firebase Authentication. Din adgangskode gemmes aldrig i appen og er ikke tilgængelig for udvikleren.</p>
+
+  <h3>Indstillinger og favoritter</h3>
+  <p>Er du logget ind, kan dine indstillinger (beregningsmetode, madhab, by) og dine favoritter synkroniseres til din konto, så de følger med til en ny enhed. Er du ikke logget ind, bliver de udelukkende på telefonen.</p>
+
+  <h3>AI-chat</h3>
+  <p>Skriver du til AI-chatten, sendes din besked til en server drevet af udvikleren og videre til <strong>Anthropic</strong>, som genererer svaret. Er du logget ind, gemmes samtalen på din konto, så du kan finde den igen. Du kan slette en samtale når som helst.</p>
+  <div class="callout">
+    <p><strong>Skriv ikke følsomme personlige oplysninger i chatten.</strong> Den er tænkt som en kilde til almen viden om islam — ikke til helbredsoplysninger, økonomiske forhold eller andet privat.</p>
+  </div>
+
+  <h3>Fejlrapportering</h3>
+  <p>Går appen ned, sendes en teknisk fejlrapport, så fejlen kan rettes. Den indeholder oplysninger om enhedstype, styresystemversion og hvor i koden fejlen opstod. Den indeholder ikke indholdet af dine samtaler.</p>
+
+  <h2>Hvad der ikke indsamles</h2>
+  <ul>
+    <li>Ingen reklame-id'er og ingen sporing på tværs af apps</li>
+    <li>Ingen kontakter, billeder, mikrofon eller kalender</li>
+    <li>Ingen salg eller videregivelse af data til tredjeparter i markedsføringsøjemed</li>
+    <li>Dine dua- og dhikr-læsninger registreres ikke</li>
+  </ul>
+
+  <h2>Hvem oplysningerne deles med</h2>
+  <p>Kun de databehandlere, der er nødvendige for at appen fungerer:</p>
+  <ul>
+    <li><strong>Google Firebase</strong> — login og opbevaring af konto, indstillinger, favoritter og samtaler (servere i EU)</li>
+    <li><strong>Anthropic</strong> — behandler dine chat-beskeder for at generere svar</li>
+    <li><strong>Render</strong> — hoster serveren, der formidler chat-beskederne (Frankfurt, EU)</li>
+    <li><strong>Leverandører af Quran-tekst og -lyd</strong> — modtager, hvilken surah du åbner, men ikke hvem du er</li>
+  </ul>
+
+  <h2>Hvor længe gemmes det</h2>
+  <p>Kontodata og samtaler gemmes, indtil du sletter dem eller sletter din konto. Data der kun ligger på telefonen, forsvinder, når du afinstallerer appen.</p>
+
+  <h2>Dine rettigheder</h2>
+  <p>Efter databeskyttelsesforordningen (GDPR) har du ret til indsigt i, berigtigelse af, sletning af og udlevering af dine oplysninger, samt til at gøre indsigelse mod behandlingen.</p>
+  <p>Det meste kan du gøre selv i appen: slette enkelte samtaler, rydde favoritter eller slette hele din konto. Har du brug for hjælp, så skriv til adressen øverst — du får svar inden for 30 dage.</p>
+  <p>Du kan klage til <strong>Datatilsynet</strong> (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>), hvis du mener, dine oplysninger behandles forkert.</p>
+
+  <h2>Børn</h2>
+  <p>Hikma er ikke rettet mod børn under 13 år, og der indsamles ikke bevidst oplysninger om dem. Er du forælder og mener, dit barn har oprettet en konto, så kontakt os — så sletter vi den.</p>
+
+  <h2>Ændringer</h2>
+  <p>Ændres denne politik, opdateres datoen øverst på siden. Væsentlige ændringer varsles i appen.</p>
+
+</section>
+
+<!-- ============ ENGLISH ============ -->
+<section id="en" role="tabpanel" aria-labelledby="tab-en" hidden>
+
+  <p class="lead">Hikma is an Islamic companion app offering prayer times, Qibla direction, Quran audio, dua and dhikr, a quiz, a Hijri calendar and an AI chat. This policy explains what the app handles, why, and what you can do about it.</p>
+
+  <p>Hikma is built and run by a single independent developer. No data is sold, and no ads are shown.</p>
+
+  <h2>Who is responsible</h2>
+  <p>Omar Karzon<br>
+  Denmark<br>
+  Contact: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
+
+  <h2>What the app handles</h2>
+
+  <h3>Location</h3>
+  <p>The app asks for your approximate or precise location in order to calculate <strong>prayer times</strong> and the <strong>Qibla direction</strong>. These features cannot work without it.</p>
+  <p>You may decline. The app then falls back to a default location, and the times will not be accurate for you.</p>
+
+  <h3>Account</h3>
+  <p>You can use Hikma <strong>without</strong> an account. If you create one, it uses <strong>email and password</strong> through Google Firebase Authentication. Your password is never stored in the app and is not visible to the developer.</p>
+
+  <h3>Settings and favourites</h3>
+  <p>When signed in, your settings (calculation method, madhab, city) and favourites can sync to your account so they follow you to a new device. When signed out, they stay on the phone only.</p>
+
+  <h3>AI chat</h3>
+  <p>When you write to the AI chat, your message goes to a server run by the developer and on to <strong>Anthropic</strong>, which generates the reply. When signed in, the conversation is saved to your account so you can return to it. You can delete any conversation at any time.</p>
+  <div class="callout">
+    <p><strong>Do not put sensitive personal information in the chat.</strong> It is meant for general knowledge about Islam — not health details, financial matters or anything private.</p>
+  </div>
+
+  <h3>Crash reporting</h3>
+  <p>If the app crashes, a technical report is sent so the fault can be fixed. It covers device type, OS version and where in the code the crash happened. It does not include the contents of your conversations.</p>
+
+  <h2>What is never collected</h2>
+  <ul>
+    <li>No advertising identifiers and no cross-app tracking</li>
+    <li>No contacts, photos, microphone or calendar</li>
+    <li>No sale or sharing of data with third parties for marketing</li>
+    <li>Your dua and dhikr readings are not recorded</li>
+  </ul>
+
+  <h2>Who it is shared with</h2>
+  <p>Only the processors needed to run the app:</p>
+  <ul>
+    <li><strong>Google Firebase</strong> — sign-in and storage of account, settings, favourites and conversations (EU servers)</li>
+    <li><strong>Anthropic</strong> — processes your chat messages to generate replies</li>
+    <li><strong>Render</strong> — hosts the server that relays chat messages (Frankfurt, EU)</li>
+    <li><strong>Quran text and audio providers</strong> — receive which surah you open, but not who you are</li>
+  </ul>
+
+  <h2>How long it is kept</h2>
+  <p>Account data and conversations are kept until you delete them or delete your account. Data held only on the phone disappears when you uninstall the app.</p>
+
+  <h2>Your rights</h2>
+  <p>Under the GDPR you have the right to access, correct, delete and export your data, and to object to its processing.</p>
+  <p>Most of this you can do yourself in the app: delete individual conversations, clear favourites, or delete your whole account. If you need help, write to the address above — you will hear back within 30 days.</p>
+  <p>You may complain to the Danish Data Protection Agency, <strong>Datatilsynet</strong> (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>), if you believe your data is being handled improperly.</p>
+
+  <h2>Children</h2>
+  <p>Hikma is not directed at children under 13, and no data about them is knowingly collected. If you are a parent and believe your child has created an account, contact us and we will delete it.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the date at the top of the page is updated. Significant changes are announced in the app.</p>
+
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p id="footnote">Hikma · Privatlivspolitik · Senest opdateret 16. juli 2026</p>
+</footer>
+
+<script>
+  const strings = {
+    da:{title:'Privatlivspolitik',meta:'Gældende fra 16. juli 2026',foot:'Hikma · Privatlivspolitik · Senest opdateret 16. juli 2026',doc:'Privatlivspolitik · Hikma'},
+    en:{title:'Privacy Policy',meta:'Effective 16 July 2026',foot:'Hikma · Privacy Policy · Last updated 16 July 2026',doc:'Privacy Policy · Hikma'}
+  };
+  function show(lang){
+    ['da','en'].forEach(l=>{
+      document.getElementById(l).hidden = (l!==lang);
+      document.getElementById('tab-'+l).setAttribute('aria-selected', l===lang);
+    });
+    document.documentElement.lang = lang;
+    document.getElementById('pagetitle').textContent = strings[lang].title;
+    document.getElementById('pagemeta').textContent = strings[lang].meta;
+    document.getElementById('footnote').textContent = strings[lang].foot;
+    document.title = strings[lang].doc;
+  }
+  document.getElementById('tab-da').addEventListener('click',()=>show('da'));
+  document.getElementById('tab-en').addEventListener('click',()=>show('en'));
+  if((navigator.language||'').slice(0,2)!=='da') show('en');
+</script>
+
+</body>
+</html>
