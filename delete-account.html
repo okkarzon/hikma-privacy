@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete your account · Hikma</title>
+  <meta name="description" content="How to delete your Hikma account and all associated data, either in the app or by request." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet" />
+  <style>
+    :root { --green:#105E51; --green-deep:#0B4A3F; --gold:#C9A24B; --paper:#FAF8F3; --ink:#1E241F; --muted:#5E655E; --hair:rgba(16,94,81,0.16); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:17px; line-height:1.6; }
+    .display { font-family:"Marcellus",Georgia,serif; font-weight:400; letter-spacing:0.01em; }
+    header { background:var(--green); color:#fff; padding:2.4rem 1.5rem 2rem; text-align:center; }
+    .wordmark { font-family:"Marcellus",Georgia,serif; font-size:1.9rem; letter-spacing:0.42em; margin:0; text-indent:0.42em; }
+    .rule { width:56px; height:2px; background:var(--gold); border:0; margin:0.9rem auto 0.8rem; }
+    .tagline { font-style:italic; font-size:0.95rem; color:rgba(255,255,255,0.82); margin:0; }
+    main { max-width:640px; margin:0 auto; padding:2.6rem 1.5rem 3.5rem; }
+    h1.display { font-size:2rem; line-height:1.15; color:var(--green-deep); margin:0 0 0.4rem; }
+    .lede { color:var(--muted); margin:0 0 2.4rem; }
+    section { margin-bottom:2.4rem; }
+    h2.display { font-size:1.25rem; color:var(--green-deep); margin:0 0 0.9rem; padding-bottom:0.5rem; border-bottom:1px solid var(--hair); }
+    p { margin:0 0 1rem; }
+    ol.steps { list-style:none; counter-reset:step; margin:0; padding:0; }
+    ol.steps li { counter-increment:step; position:relative; padding:0.15rem 0 0.9rem 3rem; min-height:2rem; }
+    ol.steps li::before { content:counter(step); position:absolute; left:0; top:0; width:2rem; height:2rem; border-radius:50%; background:var(--green); color:#fff; font-family:"Marcellus",Georgia,serif; font-size:0.95rem; display:flex; align-items:center; justify-content:center; }
+    .path { font-weight:600; color:var(--green-deep); white-space:nowrap; }
+    ul.plain { margin:0; padding-left:1.2rem; }
+    ul.plain li { margin-bottom:0.5rem; }
+    a { color:var(--green); text-decoration:underline; text-underline-offset:2px; }
+    .note { background:rgba(16,94,81,0.05); border-left:3px solid var(--gold); padding:0.9rem 1.1rem; border-radius:0 6px 6px 0; color:var(--muted); font-size:0.96rem; margin:0; }
+    .email { font-weight:600; white-space:nowrap; }
+    footer { max-width:640px; margin:0 auto; padding:1.6rem 1.5rem 3rem; border-top:1px solid var(--hair); color:var(--muted); font-size:0.85rem; }
+    footer p { margin:0.2rem 0; }
+    @media (max-width:480px){ body{font-size:16px;} h1.display{font-size:1.7rem;} .wordmark{font-size:1.55rem; letter-spacing:0.34em;} }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="wordmark">HIKMA</p>
+    <hr class="rule" />
+    <p class="tagline">Your Islamic companion</p>
+  </header>
+  <main>
+    <h1 class="display">Delete your account</h1>
+    <p class="lede">You can delete your Hikma account and everything stored with it at any time. There are two ways to do it.</p>
+    <section>
+      <h2 class="display">Delete it in the app</h2>
+      <p>This removes your account and its data right away. It cannot be undone.</p>
+      <ol class="steps">
+        <li>Open Hikma and go to the <span class="path">Profile</span> tab.</li>
+        <li>Tap <span class="path">Settings</span>.</li>
+        <li>Under <span class="path">Account</span>, tap <span class="path">Delete account</span>.</li>
+        <li>Enter your password and confirm.</li>
+      </ol>
+    </section>
+    <section>
+      <h2 class="display">Or ask us to delete it</h2>
+      <p>If you can't sign in, email us from the address on your account and we'll delete it for you:</p>
+      <p><a class="email" href="mailto:Hikma.service@outlook.com?subject=Account%20deletion%20request">Hikma.service@outlook.com</a></p>
+      <p class="note">Please send the request from the email address linked to your account so we can verify it's you. We'll delete your account and data within 30 days and confirm by email.</p>
+    </section>
+    <section>
+      <h2 class="display">What gets deleted</h2>
+      <ul class="plain">
+        <li>Your sign-in and profile</li>
+        <li>Your synced data: saved du'as and favorites, app settings, and chat history</li>
+        <li>Data stored on your device for the account</li>
+      </ul>
+      <p style="margin-top:1rem;">Once deletion is complete, none of this data is kept. Hikma does not sell your data or share it for advertising.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Hikma — Islamic companion app</p>
+    <p>Questions: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
+    <p>Last updated: 19 July 2026</p>
+  </footer>
+</body>
+</html>
