@@ -118,7 +118,7 @@
   <div class="wrap">
     <p class="brand">Hikma</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Version: 2026-08-07</p>
+    <p class="meta">Version: 2026-08-09</p>
   </div>
 </header>
 
@@ -156,13 +156,14 @@
   <p><strong>Prayer times</strong> are calculated on your device from your coordinates, the date, and your chosen method and madhab. None of that is sent anywhere. Your position is used locally and does not leave the phone for this purpose.</p>
   <p><strong>The Hijri date</strong> is likewise converted on your device.</p>
   <p><strong>Qibla direction</strong> is calculated on your device from your coordinates and the compass sensor.</p>
+  <p><strong>Prayer notifications</strong> use Android's exact-alarm permission (SCHEDULE_EXACT_ALARM) so reminders fire at the precise minute of the prayer time. The permission schedules alarms on your device only; nothing is sent anywhere. On some phones you can revoke it in system settings, in which case reminders may arrive a few minutes late.</p>
 
   <h3>3.3 Sent to services in order to work</h3>
   <p><strong>Finding your city.</strong> If you let the app determine your location, Android's own geocoder converts your coordinates into a city name. On most phones that is Google Play Services, which makes its own request with those coordinates. This happens inside Android and cannot be routed through Hikma's server.</p>
   <p><strong>Quran text and translations.</strong> Requests go to Hikma's own server, which fetches the text from the Quran Foundation API and passes it back. The Quran Foundation sees Hikma's server, not you.</p>
-  <p><strong>Quran audio.</strong> Recitation files are streamed directly from your phone to one of three hosts: api.qurancdn.com, verses.quran.com, or cdn.islamic.network. Unlike the text, the audio is fetched by your device itself, so these hosts see your IP address and which surah you are listening to. They do not receive your name, account, or coordinates.</p>
+  <p><strong>Quran audio.</strong> Recitation files are fetched directly by your phone from the Quran Foundation's audio service (api.qurancdn.com) and the file hosts it designates — currently download.quranicaudio.com and verses.quran.com — with cdn.islamic.network as a fallback. Because the audio is fetched by your device itself, these hosts see your IP address and which surah you are listening to. They do not receive your name, account, or coordinates.</p>
   <p><strong>AI chat.</strong> See section 4.</p>
-  <p><strong>Crash reports.</strong> If the app crashes, a technical report is sent to Google Crashlytics. It contains the error and its stack trace, together with device and operating-system details collected by Crashlytics, and a Firebase installation identifier. It does not include your account identifier, your chat messages, or your location.</p>
+  <p><strong>Error reports.</strong> If the app crashes — or detects an internal error it can recover from — a technical report is sent to Google Crashlytics. It contains the error message and stack trace, device and operating-system details collected by Crashlytics, and a Firebase installation identifier. It does not include your account identifier, your chat messages, or your location. Reports are retained by Google for 90 days.</p>
 
   <h3>3.4 Stored in the cloud if you create an account</h3>
   <p>An account is optional. Hikma works fully without one.</p>
@@ -181,8 +182,8 @@
   <h3>4.1 What happens to your question</h3>
   <p>Your question is sent to Hikma's own server, hosted with Render in Frankfurt, Germany. The server adds verified Quran verses where relevant, then forwards the request to Anthropic, which generates the answer. The answer streams back to your phone.</p>
   <p>What is sent to Anthropic: your question, up to eight earlier turns of the same conversation, and a language code. Not your name, account, or location.</p>
-  <p>Hikma's server does not store your question or the answer. It is processed and passed on.</p>
-  <p>Anthropic keeps API request logs for up to 7 days for abuse detection, then deletes them. Anthropic does not use API data to train its models.</p>
+  <p>Hikma's server does not store your question or the answer. It is processed and passed on. The server's hosting provider (Render) keeps standard service logs — request metadata such as your IP address, timestamp, and path, together with the server's own operational log lines about errors and security events. Those log lines never contain your question or the answer. Render's logs are kept for 7 days.</p>
+  <p>Anthropic deletes API inputs and outputs within 30 days. If a request is flagged as violating Anthropic's usage policy, Anthropic may retain it longer under its own safety terms. Anthropic does not use API data to train its models.</p>
 
   <h3>4.2 Your two choices</h3>
   <p>Before your first message, you are asked to consent to two things separately:</p>
@@ -198,6 +199,7 @@
     <li>Withdrawing choice 1 disables the chat and deletes all stored conversations.</li>
   </ul>
   <p>Withdrawal is as easy as giving consent, and it takes effect immediately.</p>
+  <p>Your consent choices are part of your account data, so a decision made on one device carries over to your other devices, and withdrawal on one device takes effect on the others once they sync. Two edge cases are worth knowing. If you withdraw consent while offline and the device never connects again, the copy in your account still shows the earlier consent — write to the address in section 1 and it will be corrected. And "Delete data on this phone" is not a withdrawal: it clears this device, but signing in again restores your account data, including your consent record. To withdraw, use the consent switches; to remove everything, delete your account.</p>
 
   <h3>4.4 Legal basis</h3>
   <p>For the AI chat, Hikma relies on your <strong>explicit consent</strong> under Article 9(2)(a), together with your <strong>consent</strong> as the general legal basis under Article 6(1)(a).</p>
@@ -216,6 +218,7 @@
         <tr><td>Quran Foundation</td><td>Which verses are requested, from Hikma's server</td><td>Not stated by the provider</td></tr>
         <tr><td>Quran audio hosts</td><td>Your IP and which surah you play</td><td>Not stated by the providers</td></tr>
         <tr><td>Google Play Services</td><td>Your coordinates, when a city name is looked up</td><td>Determined by Google</td></tr>
+        <tr><td>Google Play Integrity</td><td>Device and app integrity signals, when the app verifies its authenticity (builds installed from Google Play)</td><td>Determined by Google</td></tr>
       </tbody>
     </table>
   </div>
@@ -225,13 +228,14 @@
   <h2>6. How long data is kept</h2>
   <p><strong>On your phone:</strong> until you delete it, clear the app's data, or uninstall the app.</p>
   <p><strong>In the cloud:</strong> until you delete your account. Deleting your account removes your Firestore documents and your Firebase login.</p>
-  <p><strong>Anthropic's logs:</strong> up to 7 days, then deleted by Anthropic.</p>
-  <p><strong>Crash reports:</strong> according to Google's Crashlytics retention policy.</p>
+  <p><strong>At Anthropic:</strong> inputs and outputs are deleted within 30 days, longer only if a request is flagged under Anthropic's usage policy.</p>
+  <p><strong>Server logs at Render:</strong> 7 days.</p>
+  <p><strong>Crash and error reports:</strong> 90 days (Google Crashlytics).</p>
 
   <h2>7. Deleting your data</h2>
   <p>Hikma has three separate actions. They do different things, so read which one you want.</p>
   <p><strong>Delete data on this phone</strong> (Settings → Data and privacy)<br>
-  Clears settings, favourites, reading position, chat history, and downloaded audio from this device. It does <em>not</em> log you out, and it does <em>not</em> touch anything stored in your account.</p>
+  Clears settings, favourites, reading position, chat history, downloaded audio, and any export files created on this device. It does <em>not</em> log you out, and it does <em>not</em> touch anything stored in your account.</p>
   <p><strong>Log out</strong> (Profile)<br>
   Ends your session on this device. Your data remains, both on the phone and in your account.</p>
   <p><strong>Delete account</strong> (Profile → Delete account)<br>
@@ -241,7 +245,7 @@
   <h2>8. Your rights</h2>
   <p>Under the GDPR you have the right to:</p>
   <ul>
-    <li><strong>Access</strong> your data. Settings → Data and privacy → Export my data writes a JSON file containing what is stored on the device, including your chat history, which you can save or share.</li>
+    <li><strong>Access</strong> your data. Settings → Data and privacy → Export my data writes a machine-readable JSON file with everything Hikma has recorded about you: your profile, settings, favourites, reading history, prayer tracking, usage counters, consent record, your cached location (including coordinates, if you granted location access), and your full chat history as a separate field. Technical caches and downloaded audio files are not included — they contain no personal data. The file is created on your phone and shared only where you choose to send it.</li>
     <li><strong>Rectify</strong> inaccurate data. Edit your profile in the app, or write to the address in section 1.</li>
     <li><strong>Erase</strong> your data. See section 7.</li>
     <li><strong>Data portability.</strong> The export file is machine-readable JSON.</li>
@@ -257,6 +261,7 @@
     <li>Account data in Firestore is readable and writable only by the account it belongs to, enforced by server-side rules.</li>
     <li>Android's automatic cloud backup is switched off, so app data does not end up in your Google Drive.</li>
     <li>API keys for the Quran Foundation and Anthropic are held on Hikma's server, not in the app.</li>
+    <li>Requests to Hikma's server carry an app-authenticity token issued by Firebase App Check, so the server only answers the genuine app. The token attests the app installation, not you. To issue that token on builds installed from Google Play, Google Play services evaluates the integrity of the app and device (Google Play Integrity) and processes device signals for that purpose, under Google's terms.</li>
   </ul>
   <p>Hikma is built and maintained by one person. Security measures are proportionate to that, and this policy does not claim otherwise.</p>
 
@@ -270,7 +275,7 @@
 </main>
 
 <footer class="wrap">
-  <p>Hikma · Privacy Policy · Version: 2026-08-07</p>
+  <p>Hikma · Privacy Policy · Version: 2026-08-09</p>
 </footer>
 
 </body>
