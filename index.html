@@ -118,7 +118,8 @@
   <div class="wrap">
     <p class="brand">Hikma</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Version: 2026-08-09</p>
+    <p><a style="color:var(--mint)" href="terms.html">Terms of use and subscriptions</a></p>
+    <p class="meta">Version: 2026-12-09</p>
   </div>
 </header>
 
@@ -166,13 +167,19 @@
   <p><strong>Error reports.</strong> If the app crashes — or detects an internal error it can recover from — a technical report is sent to Google Crashlytics. It contains the error message and stack trace, device and operating-system details collected by Crashlytics, and a Firebase installation identifier. It does not include your account identifier, your chat messages, or your location. Reports are retained by Google for 90 days.</p>
 
   <h3>3.4 Stored in the cloud if you create an account</h3>
-  <p>An account is optional. Hikma works fully without one.</p>
+  <p>Creating an email/password account is optional. Subscription features may require a temporary, pseudonymous Firebase authentication identity even if you do not create an account.</p>
   <p>If you sign up with email and password, the following is stored in Google Cloud Firestore so it can be restored on a new device: your name and email address, your language, calculation method and madhab, your city and country by name, theme, reminder settings, favourite duas, your last surah and reading position, your three most recent reading positions and per-surah reading timestamps, font size and display preference, whether you have seen the reader guide, prayer tracking, app usage counters, and your consent record.</p>
   <p>Two things are deliberately excluded:</p>
   <ul>
     <li><strong>Your chat history.</strong> It stays on your phone only.</li>
     <li><strong>Your coordinates.</strong> Only the city and country names are stored, never the latitude and longitude.</li>
   </ul>
+
+  <h3>3.5 Subscriptions and purchase verification</h3>
+  <p>Hikma (also listed as DeenRoom) offers optional Premium subscriptions. Google Play, or the App Store when available, handles the payment and billing details under its own terms. Hikma does not receive your full card details.</p>
+  <p>We use RevenueCat to manage subscriptions and verify purchase status. When billing is used, RevenueCat receives the pseudonymous Firebase user identifier used for billing, purchase tokens or receipts, product and transaction identifiers, subscription status and dates, and technical information associated with the SDK and service requests. This can occur when checking available products or restoring purchases, not only after paying. We do not intentionally send your chat messages, precise location, name or email to RevenueCat.</p>
+  <p>Hikma's server verifies your subscription against RevenueCat. To enforce AI limits and prevent abuse, Firestore stores hashed user/subscription quota identifiers, request identifiers, counts, aggregate spending, processing status and expiry timestamps. These records do not contain the question or answer. Account deletion does not itself cancel a store subscription; see <a href="terms.html#subscriptions">subscription terms</a>.</p>
+  <p>Processing necessary to provide and manage your requested subscription is based on Article 6(1)(b) GDPR; fraud prevention and service integrity use our legitimate interests under Article 6(1)(f), and legally required records use Article 6(1)(c) where applicable. These purposes do not replace the separate explicit consent required for religious AI chat.</p>
 
   <h2>4. The AI chat and religious beliefs</h2>
   <p>This section matters most, so it is written plainly.</p>
@@ -186,7 +193,7 @@
   <p>Anthropic deletes API inputs and outputs within 30 days. If a request is flagged as violating Anthropic's usage policy, Anthropic may retain it longer under its own safety terms. Anthropic does not use API data to train its models.</p>
 
   <h3>4.2 Your two choices</h3>
-  <p>Before your first message, you are asked to consent to two things separately:</p>
+  <p>AI chat requires an eligible Premium subscription or trial, in addition to consent. Before your first message, you are asked to consent to two things separately:</p>
   <ol>
     <li><strong>Send my questions to the AI.</strong> Required for the chat to function. Without this, the chat is unavailable and no message is sent anywhere.</li>
     <li><strong>Remember my conversations on this phone.</strong> Optional. If you decline, the chat works but nothing is saved — each session starts fresh.</li>
@@ -203,7 +210,7 @@
 
   <h3>4.4 Legal basis</h3>
   <p>For the AI chat, Hikma relies on your <strong>explicit consent</strong> under Article 9(2)(a), together with your <strong>consent</strong> as the general legal basis under Article 6(1)(a).</p>
-  <p>For everything else in the app — Quran, settings, account data — the legal basis is your consent under Article 6(1)(a), given by choosing to use the feature or create an account.</p>
+  <p>For the existing optional Quran, settings and account features, the stated legal basis is consent under Article 6(1)(a). Subscription and service-integrity processing is described separately in section 3.5.</p>
 
   <h2>5. Who receives data, and where</h2>
   <div class="tablewrap">
@@ -213,7 +220,9 @@
       </thead>
       <tbody>
         <tr><td>Render, Inc.</td><td>Hosting Hikma's server; sees your IP for Quran text and chat requests</td><td>Frankfurt, Germany (EU)</td></tr>
-        <tr><td>Google (Firebase)</td><td>Account, cloud storage, crash reports</td><td>EU (eur3)</td></tr>
+        <tr><td>Google (Firebase)</td><td>Account or guest authentication, cloud storage, crash reports, AI quota and security records</td><td>Firestore: EU (eur3); other services according to Google</td></tr>
+        <tr><td><a href="https://www.revenuecat.com/privacy">RevenueCat</a></td><td>Billing user identifier, transaction and subscription records, SDK/service technical information</td><td>United States and other service locations</td></tr>
+        <tr><td>Google Play / Apple App Store (where available)</td><td>Store account, payment and transaction data processed by the store</td><td>According to the store provider</td></tr>
         <tr><td>Anthropic PBC</td><td>Your chat question and recent turns</td><td>United States</td></tr>
         <tr><td>Quran Foundation</td><td>Which verses are requested, from Hikma's server</td><td>Not stated by the provider</td></tr>
         <tr><td>Quran audio hosts</td><td>Your IP and which surah you play</td><td>Not stated by the providers</td></tr>
@@ -223,7 +232,7 @@
     </table>
   </div>
   <p>Hikma's server and your account data are hosted inside the EU.</p>
-  <p><strong>Transfers outside the EU.</strong> Anthropic processes data in the United States. Render, Inc. and Google are US-incorporated companies even where their servers sit in Europe. For all three, transfers are covered by the European Commission's Standard Contractual Clauses, included in the data processing agreements between Hikma and each provider.</p>
+  <p><strong>Transfers outside the EU.</strong> Anthropic processes data in the United States. Render, Inc. and Google are US-incorporated companies even where their servers sit in Europe. The providers' applicable data processing agreements and transfer safeguards, including Standard Contractual Clauses where applicable, govern international transfers. RevenueCat describes its safeguards in its <a href="https://www.revenuecat.com/dpa">Data Processing Addendum</a>.</p>
 
   <h2>6. How long data is kept</h2>
   <p><strong>On your phone:</strong> until you delete it, clear the app's data, or uninstall the app.</p>
@@ -231,6 +240,8 @@
   <p><strong>At Anthropic:</strong> inputs and outputs are deleted within 30 days, longer only if a request is flagged under Anthropic's usage policy.</p>
   <p><strong>Server logs at Render:</strong> 7 days.</p>
   <p><strong>Crash and error reports:</strong> 90 days (Google Crashlytics).</p>
+  <p><strong>AI usage ledger:</strong> daily quota and request records expire after the daily window plus a short buffer (two days from the UTC day start); daily spending records expire after seven days and monthly spending records after 65 days from their last write. Automated deletion may occur after expiry.</p>
+  <p><strong>Subscription records:</strong> retained as needed to verify, restore and administer purchases and resolve disputes or meet legal obligations. Store and RevenueCat retention may differ from local app storage. Contact support to request access or deletion of billing identifiers and associated records, subject to necessary retention.</p>
 
   <h2>7. Deleting your data</h2>
   <p>Hikma has three separate actions. They do different things, so read which one you want.</p>
@@ -240,7 +251,7 @@
   Ends your session on this device. Your data remains, both on the phone and in your account.</p>
   <p><strong>Delete account</strong> (Profile → Delete account)<br>
   Removes your Firestore documents, your Firebase login, <em>and</em> the app data on this device. Downloaded audio files are the one exception — they remain until you clear them with the button above or uninstall the app. Deleting your account cannot be undone.</p>
-  <p>Uninstalling the app removes everything stored on the phone, but not your account.</p>
+  <p>Uninstalling the app removes everything stored on the phone, but not your account. Neither uninstalling nor deleting your account automatically cancels your subscription. Cancel it in the store where you purchased it. Contact support if you also want billing records removed; necessary transaction and legal records may be retained.</p>
 
   <h2>8. Your rights</h2>
   <p>Under the GDPR you have the right to:</p>
@@ -260,7 +271,7 @@
     <li>Communication with all services uses encrypted connections (HTTPS).</li>
     <li>Account data in Firestore is readable and writable only by the account it belongs to, enforced by server-side rules.</li>
     <li>Android's automatic cloud backup is switched off, so app data does not end up in your Google Drive.</li>
-    <li>API keys for the Quran Foundation and Anthropic are held on Hikma's server, not in the app.</li>
+    <li>Secret API keys for the Quran Foundation, Anthropic and RevenueCat are held on Hikma's server, not in the app. RevenueCat's public store SDK key is part of the app.</li>
     <li>Requests to Hikma's server carry an app-authenticity token issued by Firebase App Check, so the server only answers the genuine app. The token attests the app installation, not you. To issue that token on builds installed from Google Play, Google Play services evaluates the integrity of the app and device (Google Play Integrity) and processes device signals for that purpose, under Google's terms.</li>
   </ul>
   <p>Hikma is built and maintained by one person. Security measures are proportionate to that, and this policy does not claim otherwise.</p>
@@ -275,7 +286,7 @@
 </main>
 
 <footer class="wrap">
-  <p>Hikma · Privacy Policy · Version: 2026-08-09</p>
+  <p>Hikma · Privacy Policy · Version: 2026-12-09</p>
 </footer>
 
 </body>
