@@ -12,36 +12,37 @@ Rule: when a policy version is bumped, every figure below is
 re-checked against its source, and the "verified" date is updated —
 even when the figure is unchanged.
 
-## 30 days — Anthropic (sections 4.1 and 6)
+## 2026-12-22 review for the draft
 
-Anthropic deletes API inputs and outputs within 30 days; requests
-flagged under their usage policy can be retained longer under their
-safety terms. ZDR (zero data retention) requires a separate commercial
-agreement, which Hikma does NOT have — the standard terms apply.
+This review describes provider documentation. Confirm the settings for the
+actual workspace and commercial agreements before the draft goes live.
+The prior 2026-08-09 review is in Git history.
 
-- Source: https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data
-  and https://platform.claude.com/docs/en/manage-claude/api-and-data-retention
-- Verified: 2026-08-09 (this correction replaced the untraceable
-  "up to 7 days" claim).
+### Anthropic API
 
-## 90 days — Google Crashlytics (sections 3.3 and 6)
+Standard processing normally removes prompts and responses within 30 days.
+Exceptions can include policy enforcement, legal obligations, product features
+or contractual changes. Commercial API content is excluded from training by
+default. Explicit data sharing, such as feedback, can change that.
 
-Crash and error reports are retained in the Firebase console for
-90 days.
+- https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data
+- https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training
 
-- Source: https://firebase.google.com/docs/crashlytics (data retention)
-- Verified: 2026-08-09.
+### Firebase Crashlytics
 
-## 7 days — Render service logs (sections 4.1 and 6)
+The 90 days specify the interval before removal of traces, extracted
+minidump information and related identifiers begins. Backup removal takes
+additional time.
 
-Render's free tier retains service logs (HTTP request metadata and the
-app's own stdout/stderr) for 7 days. NOTE: this figure is TIER-BOUND —
-if the backend moves off the free tier, paid tiers retain longer, and
-the policy must be updated.
+- https://firebase.google.com/support/privacy
 
-- Source: https://render.com/pricing (log retention per plan) and
-  https://render.com/docs/logging
-- Verified: 2026-08-09.
+### Render
+
+Use the workspace plan when checking log retention. The service instance
+size alone cannot confirm the period. Render lists seven days for Hobby,
+14 for Pro and 30 for Scale and Enterprise.
+
+- https://render.com/docs/logging
 
 ## Single-source rule
 
