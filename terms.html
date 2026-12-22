@@ -1,140 +1,114 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Terms of use · Hikma / DeenRoom</title><style>
-  :root{
-    --green:#0F5F4F;
-    --green-deep:#0A4438;
-    --gold:#D4B77D;
-    --mint:#CDE5D9;
-    --paper:#FBFAF7;
-    --ink:#1D2B26;
-    --ink-soft:#4A5C56;
-    --rule:#E2E8E4;
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of use and subscriptions · Deen Room</title>
+  <meta name="description" content="Deen Room Premium plans, trials, renewals, cancellation, AI features and support. Terms in English and Danish.">
+  <style>
+  :root{--ink:#172e28;--text:#344d45;--green:#0d594a;--deep:#093f35;--gold:#efd197;--paper:#fbfaf7;--line:#cbdad2;--tint:#edf5ee}
+  *{box-sizing:border-box}
+  html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.62;background:var(--paper);color:var(--text);-webkit-text-size-adjust:100%}
+  body{margin:0;overflow-wrap:anywhere}
+  header{background:var(--deep);color:#fff;border-bottom:3px solid #d5b376}
+  .wrap{max-width:49rem;margin-inline:auto;padding-inline:clamp(1rem,5vw,2rem)}
+  header .wrap{padding-block:2rem 1rem}
+  .brand{margin:0 0 .45rem;font:italic 600 1.35rem Georgia,serif;color:var(--gold)}
+  h1,h2,h3{line-height:1.21;text-wrap:pretty}
+  h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+  h1{font-size:clamp(2rem,4.7vw,2.65rem);margin:.1rem 0 .9rem}
+  .meta{font-size:.875rem;color:#d4e5da;margin:.55rem 0 1rem}
+  nav{display:flex;flex-wrap:wrap;column-gap:1.2rem;margin-top:1rem;border-top:1px solid #487267;padding-top:.45rem}
+  nav a{display:flex;align-items:center;color:#fff;min-height:44px;font-size:.925rem}
+  nav a[aria-current]{color:var(--gold);font-weight:600;text-decoration:none}
+  a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:hover{text-decoration-thickness:2px}
+  a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+  main{padding-block:.8rem 2.7rem}
+  .lead{font-size:1.12em;color:var(--ink);margin:1rem 0}
+  h2{color:var(--green);font-size:1.6em;margin:2.1rem 0 .7rem;border-top:1px solid var(--line);padding-top:1.5rem}
+  h3{font-size:1.06em;margin:1.6rem 0 .45rem;color:var(--ink)}
+  p{margin:.75rem 0}
+  li{margin:.5rem 0}
+  li::marker{font-weight:600;color:var(--green)}
+  ul,ol{padding-inline-start:1.35em}
+  strong{font-weight:650;color:var(--ink)}
+  .note{padding:1rem 1.2rem;border-inline-start:3px solid #af853b;background:var(--tint);margin:1.25rem 0}
+  .note p:first-child{margin-top:0}
+  .note p:last-child{margin-bottom:0}
+  table{width:100%;border-collapse:collapse;line-height:1.45;margin:1rem 0;font-size:.95em}
+  th,td{padding:.75rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  th{background:var(--tint);color:var(--ink);font-weight:600}
+  td:first-child{font-weight:600;color:var(--ink)}
+  footer{border-top:1px solid var(--line);font-size:.94rem;padding-block:1.25rem 2.5rem}
+  [id]{scroll-margin-top:1rem}
+  @media(max-width:42rem){
+    header .wrap{padding-block:1.35rem .7rem}
+    nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.8rem}
+    nav a{padding:.3rem 0}
+    table,tbody,tr,th,td{display:block}
+    thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    tr{border-bottom:1px solid var(--line);padding:.75rem 0}
+    td{padding:.15rem 0;border:0}
+    td:first-child{color:var(--green);font-size:1.06em}
+    td[data-label]::before{content:attr(data-label) " ";font-weight:600;color:var(--ink)}
   }
-  *{box-sizing:border-box;}
-  html{-webkit-text-size-adjust:100%;}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Inter',system-ui,-apple-system,sans-serif;
-    font-size:17px;
-    line-height:1.65;
-  }
-  header{
-    background:var(--green-deep);
-    color:var(--mint);
-    padding:44px 24px 36px;
-  }
-  .wrap{max-width:720px;margin:0 auto;}
-  .brand{
-    font-family:'Lora',Georgia,serif;
-    font-style:italic;
-    font-weight:600;
-    font-size:34px;
-    color:var(--gold);
-    margin:0 0 6px;
-    letter-spacing:.01em;
-  }
-  header h1{
-    font-family:'Lora',Georgia,serif;
-    font-weight:400;
-    font-size:20px;
-    margin:0;
-    color:#fff;
-  }
-  .meta{
-    margin-top:18px;
-    font-size:14px;
-    color:rgba(205,229,217,.75);
-  }
-  main{padding:8px 24px 72px;}
-  h2{
-    font-family:'Lora',Georgia,serif;
-    font-weight:600;
-    font-size:22px;
-    color:var(--green);
-    margin:44px 0 2px;
-    padding-top:22px;
-    border-top:1px solid var(--rule);
-  }
-  h2:first-of-type{border-top:0;padding-top:0;margin-top:34px;}
-  h3{font-size:16px;font-weight:600;margin:26px 0 4px;color:var(--ink);}
-  p{margin:12px 0;color:var(--ink-soft);}
-  li{margin:7px 0;color:var(--ink-soft);}
-  ul,ol{padding-left:22px;}
-  strong{color:var(--ink);font-weight:600;}
-  em{font-style:italic;}
-  .lead{font-size:18px;color:var(--ink);}
-  a{color:var(--green);text-decoration-color:var(--gold);text-underline-offset:3px;}
-  .callout{
-    background:#fff;
-    border:1px solid var(--rule);
-    border-left:3px solid var(--gold);
-    border-radius:2px;
-    padding:16px 18px;
-    margin:22px 0;
-  }
-  .callout p{margin:6px 0;}
-  table{
-    width:100%;
-    border-collapse:collapse;
-    margin:18px 0;
-    font-size:15px;
-  }
-  th,td{
-    text-align:left;
-    vertical-align:top;
-    padding:10px 12px;
-    border-bottom:1px solid var(--rule);
-    color:var(--ink-soft);
-  }
-  th{color:var(--ink);font-weight:600;background:#fff;}
-  .tablewrap{overflow-x:auto;}
-  footer{
-    border-top:1px solid var(--rule);
-    padding:26px 24px 60px;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-  @media (max-width:520px){
-    body{font-size:16px;}
-    .brand{font-size:28px;}
-    header{padding:34px 20px 28px;}
-    main{padding:8px 20px 56px;}
-  }
-</style></head>
-<body><header><div class="wrap"><p class="brand">Hikma / DeenRoom</p><h1>Terms of use and subscriptions</h1><p class="meta">Version: 2026-12-09</p><p><a style="color:var(--mint)" href="./">Privacy Policy</a> · <a style="color:var(--mint)" href="#da" lang="da">Dansk</a></p></div></header>
+  @media print{header{background:#fff;color:var(--ink)}.meta,.brand{color:var(--ink)}nav{display:none}h2,h3{break-after:avoid}tr{break-inside:avoid}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="brand">Deen Room</p>
+    <h1>Terms of use and subscriptions</h1>
+    <p class="meta">Terms of 9 December 2026 · Draft revision</p>
+    <nav aria-label="Related pages"><a href="index.html">Privacy policy</a><a aria-current="page" href="terms.html">Subscription terms</a><a href="delete-account.html">Delete your account</a><a href="sources.html">Sources and licences</a></nav>
+  </div>
+</header>
 <main class="wrap">
-<p class="lead">These terms cover the Islamic companion app Hikma (also listed as DeenRoom), its free features and optional Premium subscription.</p>
-<h2>1. Provider and use</h2>
-<p>Operated by Omar Karzon, Aarhus, Denmark. Support: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>. The app is intended for users aged 16 and over. Use the app lawfully and do not interfere with the service, bypass access controls or abuse automated requests. Free features do not require a paid subscription.</p>
-<h2 id="subscriptions">2. Premium subscription</h2>
-<p>Premium provides access to the paid features shown in the app, which may include AI chat, additional reciters, offline audio, themes, widgets and custom adhan on supported devices. Some features require internet access, device permissions or additional platform support.</p>
-<table><thead><tr><th>Plan</th><th>Standard Danish price</th><th>Billing period</th></tr></thead><tbody><tr><td>Monthly</td><td>DKK 39</td><td>One month</td></tr><tr><td>Annual</td><td>DKK 299</td><td>One year, charged in full</td></tr></tbody></table>
-<p>Actual localized prices, taxes, introductory offers and eligibility are shown in the app and store checkout before purchase. The total price and billing period displayed by the store apply. An eligible three-day free trial may be offered; if not cancelled before the trial ends, it converts automatically to the selected paid plan at the price disclosed at checkout. If you are not eligible for a trial, the store may charge immediately.</p>
-<p>The subscription renews automatically for the selected period unless cancelled before renewal. Manage or cancel it in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>, or <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> if purchased through the App Store when available. Follow the store's displayed renewal deadline. Cancellation generally stops future renewals; paid access generally continues to the end of the current paid period. Trial access after cancellation depends on the store's terms and applicable law.</p>
-<p>Uninstalling the app, deleting local data or deleting your account does not cancel an active subscription. Use Restore purchases in the app to recover eligible purchases using the original store account. An email/password account is optional; a pseudonymous billing identity may be created to associate purchases with the app.</p>
-<p>Refunds, withdrawal and remedies for digital services are governed by applicable consumer law and the applicable store's purchase process. In the EU, distance contracts generally carry a 14-day withdrawal right, subject to the lawful exceptions and conditions for digital content or services. These terms do not waive mandatory rights. Contact support or use the store's refund process to exercise your rights; cancellation of renewal is distinct from withdrawal.</p>
-<p>Prices may change for objectively justified reasons, such as taxes, third-party service costs or substantial changes in the service. Changes to existing subscriptions require appropriate advance notice and any consent required by the store or law. You may cancel before a changed renewal price takes effect.</p>
-<h2>3. AI, prayer times and religious content</h2>
-<p>AI is available only to eligible Premium users who have given separate explicit consent. The current allowance is up to 3 questions per UTC day during an eligible trial and up to 20 per UTC day for paid subscribers. Shared cost, service and abuse-prevention limits can reduce availability. AI outputs can be incomplete or incorrect; check Quran and hadith references and consult a qualified scholar for religious rulings. Prayer times and Qibla depend on location, calculation settings and device sensors. The app is a support tool, not a substitute for professional advice.</p>
-<h2>4. Intellectual property and privacy</h2>
-<p>Third-party Quran translations, recitations, fonts and other materials remain subject to their own rights and licences. The <a href="sources.html">source credits and licence notices</a> apply. Our <a href="./">Privacy Policy</a> explains account, subscription and AI processing. Nothing here changes the separate consent choices in the app.</p>
-<h2>5. Availability, changes and consumer rights</h2>
-<p>Features depend on supported devices, store availability and third-party services. We may perform maintenance and make reasonable changes for security, legal compliance or service improvements. Material changes to paid services or terms will be communicated as required by law; mandatory consumer rights and remedies remain unaffected. Danish law applies without depriving consumers of mandatory protection in their country of habitual residence.</p>
-<p>For a complaint, contact support first. Danish consumers can find consumer guidance and applicable complaint routes at <a href="https://forbrug.dk">forbrug.dk</a>.</p>
-<h2 id="da" lang="da">Brugervilkår på dansk</h2>
-<section lang="da">
-<p>Hikma (også kaldet DeenRoom) drives af Omar Karzon, Aarhus, Danmark. Kontakt: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>. Appen er beregnet til brugere fra 16 år. Brug appen lovligt, og undlad at omgå adgangskontrol eller misbruge tjenesten. Gratis funktioner kræver ikke abonnement.</p>
-<h3>Premium og betaling</h3>
-<p>Premium giver adgang til de betalte funktioner, der fremgår af appen, fx AI, ekstra oplæsere, offline lyd, temaer, widgets og egen adhan på understøttede enheder. Internetadgang, tilladelser og platform kan være nødvendige.</p>
-<p>Standardpriser i Danmark: 39 kr. pr. måned eller 299 kr. pr. år (hele årsbeløbet opkræves på én gang). Den faktiske lokale pris, afregningsperiode og eventuelle tilbud fremgår inden købet. Berettigede brugere kan få 3 dages gratis prøveperiode. Hvis den ikke opsiges inden udløb, overgår den automatisk til det valgte betalte abonnement til den viste pris. Uden ret til prøveperioden kan betaling ske straks.</p>
-<p>Abonnementet fornys automatisk for den valgte periode, medmindre det opsiges inden fornyelsen. Administrér eller opsig via <a href="https://play.google.com/store/account/subscriptions">Google Play</a> eller <a href="https://apps.apple.com/account/subscriptions">App Store</a>, hvor købet er foretaget. Opsigelse stopper normalt kommende betalinger; allerede betalt adgang fortsætter normalt til periodens udløb. Følg butikkens viste frist. Sletning af appen eller kontoen opsiger ikke abonnementet. Gendan køb i appen med den oprindelige butikskonto.</p>
-<p>Fortrydelse og tilbagebetaling følger gældende forbrugerret og butikkens købsproces. Ved fjernsalg i EU gælder som udgangspunkt 14 dages fortrydelsesret med lovbestemte betingelser og undtagelser for digitale tjenester og digitalt indhold. Vilkårene begrænser ikke ufravigelige rettigheder. Kontakt support eller butikkens refusionsfunktion. Fortrydelse er ikke det samme som opsigelse af fornyelse.</p>
-<p>Prisændringer kan ske af saglige grunde, fx ændrede afgifter, leverandøromkostninger eller væsentlige tjenesteændringer, med passende forudgående varsel og nødvendigt samtykke. Du kan opsige inden ændret fornyelsespris træder i kraft.</p>
-<h3>AI og religiøst indhold</h3>
-<p>AI kræver særskilt udtrykkeligt samtykke og berettiget Premium-adgang. Prøveperioden giver op til 3 spørgsmål pr. UTC-døgn og betalende abonnementer op til 20. Fælles forbrugs- og sikkerhedsgrænser kan begrænse adgangen. AI kan tage fejl; kontrollér kilder og spørg en kvalificeret lærd ved religiøse afgørelser. Bønnetider og Qibla afhænger af placering, beregningsvalg og enhedens sensorer.</p>
-<h3>Øvrige vilkår</h3>
-<p>Tredjepartsmateriale er omfattet af de respektive licenser. Se <a href="sources.html">kildehenvisninger og licenser</a> og vores <a href="./">privatlivspolitik</a>. En e-mailkonto er valgfri; en pseudonym betalingsidentitet kan oprettes. Vedligeholdelse og sagligt begrundede ændringer kan være nødvendige, fx for sikkerhed og lovgivning. Væsentlige ændringer meddeles i overensstemmelse med gældende regler. Ufravigelige forbrugerrettigheder påvirkes ikke. Dansk ret gælder uden at fratage dig ufravigelig beskyttelse i dit bopælsland. Klager sendes først til support; se <a href="https://forbrug.dk">forbrug.dk</a> for vejledning.</p>
-</section>
-</main><footer class="wrap"><p>Hikma / DeenRoom · Terms of use · 2026-12-09</p></footer></body></html>
+  <p class="lead">These terms cover Deen Room, its free features and its optional Premium subscription. <a lang="da" href="#da">Læs vilkårene på dansk.</a></p>
+  <h2>1. Provider and use</h2>
+  <p>Operated by Omar Karzon, Aarhus, Denmark. For support, email <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>. The app is intended for users aged 16 and over. Use the app lawfully and do not interfere with the service, bypass access controls or abuse automated requests. Free features do not require a paid subscription.</p>
+  <h2 id="subscriptions">2. Premium subscription</h2>
+  <p>Premium provides access to the paid features shown in the app, which may include AI chat, additional reciters, offline audio, themes, widgets and custom adhan on supported devices. Some features require internet access, device permissions or additional platform support.</p>
+  <table>
+    <thead><tr><th scope="col">Plan</th><th scope="col">Standard Danish price</th><th scope="col">Billing period</th></tr></thead>
+    <tbody>
+      <tr><td>Monthly</td><td>DKK 39</td><td data-label="Billing period">One month</td></tr>
+      <tr><td>Annual</td><td>DKK 299</td><td data-label="Billing period">One year, charged in full</td></tr>
+    </tbody>
+  </table>
+  <p>Actual localized prices, taxes, introductory offers and eligibility are shown in the app and store checkout before purchase. The total price and billing period displayed by the store apply. An eligible three-day free trial may be offered. If not cancelled before the trial ends, it converts automatically to the selected paid plan at the price disclosed at checkout. If you are not eligible for a trial, the store may charge immediately.</p>
+  <p>The subscription renews automatically for the selected period unless cancelled before renewal. Manage or cancel it in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>, or <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> if purchased through the App Store when available. Follow the store's displayed renewal deadline. Cancellation generally stops future renewals. Paid access generally continues to the end of the current paid period. Trial access after cancellation depends on the store's terms and applicable law.</p>
+  <p>Deleting local data, deleting your account or uninstalling the app leaves a subscription or trial active. To recover eligible purchases, open the Premium purchase window and choose <strong>Restore purchases</strong> using the original store account.</p>
+  <p>An email and password account is optional. The app can create a separate pseudonymous guest billing identity when checking regional availability, even before a purchase. See <a href="delete-account.html">account deletion and guest billing help</a>.</p>
+  <p>Refunds, withdrawal and remedies for digital services are governed by applicable consumer law and the applicable store's purchase process. In the EU, distance contracts generally carry a 14-day withdrawal right, subject to the lawful exceptions and conditions for digital content or services. These terms do not waive mandatory rights. Contact support or use the store's refund process to exercise your rights. Cancellation of renewal is distinct from withdrawal.</p>
+  <p>Prices may change for objectively justified reasons, such as taxes, third-party service costs or substantial changes in the service. Changes to existing subscriptions require appropriate advance notice and any consent required by the store or law. You may cancel before a changed renewal price takes effect.</p>
+  <h2>3. AI, prayer times and religious content</h2>
+  <p>AI is available in supported regions to eligible Premium users who have given separate explicit consent. See <a href="index.html#ai">what is sent with an AI question</a>. The current allowance is up to 3 questions per UTC day during an eligible trial and up to 20 per UTC day for paid subscribers. Shared cost, service and abuse-prevention limits can reduce availability. AI outputs can be incomplete or incorrect. Check Quran and hadith references and consult a qualified scholar for religious rulings. Prayer times and Qibla depend on location, calculation settings and device sensors. Use the app as a support tool and seek professional advice where appropriate.</p>
+  <h2>4. Intellectual property and privacy</h2>
+  <p>Third-party Quran translations, recitations, fonts and other materials remain subject to their own rights and licences. The <a href="sources.html">source credits and licence notices</a> apply. Our <a href="index.html">Privacy Policy</a> explains account, subscription and AI processing. Nothing here changes the separate consent choices in the app.</p>
+  <h2>5. Availability, changes and consumer rights</h2>
+  <p>Features depend on supported devices, store availability and third-party services. We may perform maintenance and make reasonable changes for security, legal compliance or service improvements. Material changes to paid services or terms will be communicated as required by law. Mandatory consumer rights and remedies remain unaffected. Danish law applies without depriving consumers of mandatory protection in their country of habitual residence.</p>
+  <p>For a complaint, contact support first. Danish consumers can find consumer guidance and applicable complaint routes at <a href="https://forbrug.dk">forbrug.dk</a>.</p>
+  <h2 id="da" lang="da">Brugervilkår på dansk</h2>
+  <section lang="da">
+  <p>Deen Room drives af Omar Karzon, Aarhus, Danmark. Skriv til <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>. Appen er beregnet til brugere fra 16 år. Brug appen lovligt, og undlad at omgå adgangskontrol eller misbruge tjenesten. Gratis funktioner kræver ikke abonnement.</p>
+  <h3>Premium og betaling</h3>
+  <p>Premium giver adgang til de betalte funktioner, der fremgår af appen, fx AI, ekstra oplæsere, offline lyd, temaer, widgets og egen adhan på understøttede enheder. Internetadgang, tilladelser og platform kan være nødvendige.</p>
+  <p>Standardpriserne i Danmark er 39 kr. pr. måned eller 299 kr. pr. år (hele årsbeløbet opkræves på én gang). Den faktiske lokale pris, afregningsperiode og eventuelle tilbud fremgår inden købet. Berettigede brugere kan få 3 dages gratis prøveperiode. Hvis den ikke opsiges inden udløb, overgår den automatisk til det valgte betalte abonnement til den viste pris. Uden ret til prøveperioden kan betaling ske straks.</p>
+  <p>Abonnementet fornys automatisk for den valgte periode, medmindre det opsiges inden fornyelsen. Administrér eller opsig via <a href="https://play.google.com/store/account/subscriptions">Google Play</a> eller <a href="https://apps.apple.com/account/subscriptions">App Store</a>, hvor købet er foretaget. Opsigelse stopper normalt kommende betalinger. Allerede betalt adgang fortsætter normalt til periodens udløb. Følg butikkens viste frist. Sletning af appen eller kontoen opsiger ikke abonnementet. Vælg <strong>Gendan køb</strong> i købsvinduet med den oprindelige butikskonto. Se <a href="delete-account.html" lang="en">Delete your account</a> for hjælp til kontosletning.</p>
+  <p>Fortrydelse og tilbagebetaling følger gældende forbrugerret og butikkens købsproces. Ved fjernsalg i EU gælder som udgangspunkt 14 dages fortrydelsesret med lovbestemte betingelser og undtagelser for digitale tjenester og digitalt indhold. Vilkårene begrænser ikke ufravigelige rettigheder. Kontakt support eller butikkens refusionsfunktion. Fortrydelse og opsigelse af fornyelse er to forskellige handlinger.</p>
+  <p>Prisændringer kan ske af saglige grunde, fx ændrede afgifter, leverandøromkostninger eller væsentlige tjenesteændringer, med passende forudgående varsel og nødvendigt samtykke. Du kan opsige inden ændret fornyelsespris træder i kraft.</p>
+  <h3>AI og religiøst indhold</h3>
+  <p>AI tilbydes i udvalgte regioner og kræver særskilt udtrykkeligt samtykke og berettiget Premium-adgang. Prøveperioden giver op til 3 spørgsmål pr. UTC-døgn og betalende abonnementer op til 20. Fælles forbrugs- og sikkerhedsgrænser kan begrænse adgangen. AI kan tage fejl. Kontrollér kilder og spørg en kvalificeret lærd ved religiøse afgørelser. Bønnetider og Qibla afhænger af placering, beregningsvalg og enhedens sensorer.</p>
+  <h3>Øvrige vilkår</h3>
+  <p>Tredjepartsmateriale er omfattet af de respektive licenser. Se <a href="sources.html">kildehenvisninger og licenser</a> og vores <a href="index.html">privatlivspolitik</a>. En konto med e-mail er valgfri. Appen kan oprette en separat, pseudonym betalingsidentitet for gæster, når den kontrollerer tilgængelige funktioner i regionen, også før et køb. Vedligeholdelse og sagligt begrundede ændringer kan være nødvendige, fx for sikkerhed og lovgivning. Væsentlige ændringer meddeles i overensstemmelse med gældende regler. Ufravigelige forbrugerrettigheder påvirkes ikke. Dansk ret gælder uden at fratage dig ufravigelig beskyttelse i dit bopælsland. Klager sendes først til support. Se <a href="https://forbrug.dk">forbrug.dk</a> for vejledning.</p>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Deen Room · Terms of use and subscriptions</p>
+  <p>For help in Danish or English, email <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>.</p>
+</footer>
+</body>
+</html>

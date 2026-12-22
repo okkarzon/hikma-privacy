@@ -1,266 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · Hikma</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --green:#0F5F4F;
-    --green-deep:#0A4438;
-    --gold:#D4B77D;
-    --mint:#CDE5D9;
-    --paper:#FBFAF7;
-    --ink:#1D2B26;
-    --ink-soft:#4A5C56;
-    --rule:#E2E8E4;
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Deen Room</title>
+  <meta name="description" content="How Deen Room handles location, account data, saved conversations, AI questions, subscriptions and deletion.">
+  <style>
+  :root{--ink:#172e28;--text:#344d45;--green:#0d594a;--deep:#093f35;--gold:#efd197;--paper:#fbfaf7;--line:#cbdad2;--tint:#edf5ee}
+  *{box-sizing:border-box}
+  html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.62;background:var(--paper);color:var(--text);-webkit-text-size-adjust:100%}
+  body{margin:0;overflow-wrap:anywhere}
+  header{background:var(--deep);color:#fff;border-bottom:3px solid #d5b376}
+  .wrap{max-width:49rem;margin-inline:auto;padding-inline:clamp(1rem,5vw,2rem)}
+  header .wrap{padding-block:2rem 1rem}
+  .brand{margin:0 0 .45rem;font:italic 600 1.35rem Georgia,serif;color:var(--gold)}
+  h1,h2,h3{line-height:1.21;text-wrap:pretty}
+  h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+  h1{font-size:clamp(2rem,4.7vw,2.65rem);margin:.1rem 0 .9rem}
+  .meta{font-size:.875rem;color:#d4e5da;margin:.55rem 0 1rem}
+  nav{display:flex;flex-wrap:wrap;column-gap:1.2rem;margin-top:1rem;border-top:1px solid #487267;padding-top:.45rem}
+  nav a{display:flex;align-items:center;color:#fff;min-height:44px;font-size:.925rem}
+  nav a[aria-current]{color:var(--gold);font-weight:600;text-decoration:none}
+  a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:hover{text-decoration-thickness:2px}
+  a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+  main{padding-block:.8rem 2.7rem}
+  .lead{font-size:1.12em;color:var(--ink);margin:1rem 0}
+  h2{color:var(--green);font-size:1.6em;margin:2.1rem 0 .7rem;border-top:1px solid var(--line);padding-top:1.5rem}
+  h3{font-size:1.06em;margin:1.6rem 0 .45rem;color:var(--ink)}
+  p{margin:.75rem 0}
+  li{margin:.5rem 0}
+  li::marker{font-weight:600;color:var(--green)}
+  ul,ol{padding-inline-start:1.35em}
+  strong{font-weight:650;color:var(--ink)}
+  .note{padding:1rem 1.2rem;border-inline-start:3px solid #af853b;background:var(--tint);margin:1.25rem 0}
+  .note p:first-child{margin-top:0}
+  .note p:last-child{margin-bottom:0}
+  table{width:100%;border-collapse:collapse;line-height:1.45;margin:1rem 0;font-size:.95em}
+  th,td{padding:.75rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  th{background:var(--tint);color:var(--ink);font-weight:600}
+  td:first-child{font-weight:600;color:var(--ink)}
+  footer{border-top:1px solid var(--line);font-size:.94rem;padding-block:1.25rem 2.5rem}
+  [id]{scroll-margin-top:1rem}
+  @media(max-width:42rem){
+    header .wrap{padding-block:1.35rem .7rem}
+    nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.8rem}
+    nav a{padding:.3rem 0}
+    table,tbody,tr,th,td{display:block}
+    thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    tr{border-bottom:1px solid var(--line);padding:.75rem 0}
+    td{padding:.15rem 0;border:0}
+    td:first-child{color:var(--green);font-size:1.06em}
+    td[data-label]::before{content:attr(data-label) " ";font-weight:600;color:var(--ink)}
   }
-  *{box-sizing:border-box;}
-  html{-webkit-text-size-adjust:100%;}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Inter',system-ui,-apple-system,sans-serif;
-    font-size:17px;
-    line-height:1.65;
-  }
-  header{
-    background:var(--green-deep);
-    color:var(--mint);
-    padding:44px 24px 36px;
-  }
-  .wrap{max-width:720px;margin:0 auto;}
-  .brand{
-    font-family:'Lora',Georgia,serif;
-    font-style:italic;
-    font-weight:600;
-    font-size:34px;
-    color:var(--gold);
-    margin:0 0 6px;
-    letter-spacing:.01em;
-  }
-  header h1{
-    font-family:'Lora',Georgia,serif;
-    font-weight:400;
-    font-size:20px;
-    margin:0;
-    color:#fff;
-  }
-  .meta{
-    margin-top:18px;
-    font-size:14px;
-    color:rgba(205,229,217,.75);
-  }
-  main{padding:8px 24px 72px;}
-  h2{
-    font-family:'Lora',Georgia,serif;
-    font-weight:600;
-    font-size:22px;
-    color:var(--green);
-    margin:44px 0 2px;
-    padding-top:22px;
-    border-top:1px solid var(--rule);
-  }
-  h2:first-of-type{border-top:0;padding-top:0;margin-top:34px;}
-  h3{font-size:16px;font-weight:600;margin:26px 0 4px;color:var(--ink);}
-  p{margin:12px 0;color:var(--ink-soft);}
-  li{margin:7px 0;color:var(--ink-soft);}
-  ul,ol{padding-left:22px;}
-  strong{color:var(--ink);font-weight:600;}
-  em{font-style:italic;}
-  .lead{font-size:18px;color:var(--ink);}
-  a{color:var(--green);text-decoration-color:var(--gold);text-underline-offset:3px;}
-  .callout{
-    background:#fff;
-    border:1px solid var(--rule);
-    border-left:3px solid var(--gold);
-    border-radius:2px;
-    padding:16px 18px;
-    margin:22px 0;
-  }
-  .callout p{margin:6px 0;}
-  table{
-    width:100%;
-    border-collapse:collapse;
-    margin:18px 0;
-    font-size:15px;
-  }
-  th,td{
-    text-align:left;
-    vertical-align:top;
-    padding:10px 12px;
-    border-bottom:1px solid var(--rule);
-    color:var(--ink-soft);
-  }
-  th{color:var(--ink);font-weight:600;background:#fff;}
-  .tablewrap{overflow-x:auto;}
-  footer{
-    border-top:1px solid var(--rule);
-    padding:26px 24px 60px;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-  @media (max-width:520px){
-    body{font-size:16px;}
-    .brand{font-size:28px;}
-    header{padding:34px 20px 28px;}
-    main{padding:8px 20px 56px;}
-  }
-</style>
+  @media print{header{background:#fff;color:var(--ink)}.meta,.brand{color:var(--ink)}nav{display:none}h2,h3{break-after:avoid}tr{break-inside:avoid}}
+  </style>
 </head>
 <body>
-
 <header>
   <div class="wrap">
-    <p class="brand">Hikma</p>
-    <h1>Privacy Policy</h1>
-    <p><a style="color:var(--mint)" href="terms.html">Terms of use and subscriptions</a> · <a style="color:var(--mint)" href="sources.html">Sources and licences</a></p>
-    <p class="meta">Version: 2026-12-09</p>
+    <p class="brand">Deen Room</p>
+    <h1>Privacy policy</h1>
+    <p class="meta">Privacy policy of 9 December 2026 · Draft revision</p>
+    <nav aria-label="Related pages"><a aria-current="page" href="index.html">Privacy policy</a><a href="terms.html#subscriptions">Subscription terms</a><a href="delete-account.html">Delete your account</a><a href="sources.html">Sources and licences</a></nav>
   </div>
 </header>
-
 <main class="wrap">
+  <p class="lead">Deen Room helps you find prayer times and the Qibla, read and listen to the Quran, explore duas and hadith, and use the Hijri calendar, quizzes and optional AI chat.</p>
+  <p>You can use the app without an email account. Some features can create a separate guest billing identity. See <a href="#billing">billing and subscriptions</a>, <a href="#ai">AI chat</a> or <a href="#deletion">how to delete your data</a>.</p>
+  <p>Deen Room is developed and operated by one private individual. No data is sold, and no advertising is shown.</p>
 
-  <p class="lead">Hikma is an Islamic companion app offering prayer times, Qibla direction, Quran reading and recitation, duas and dhikr, a quiz, a Hijri calendar, and an AI chat. This policy explains what information the app processes, why, and what you can do about it.</p>
-
-  <p>Hikma is developed and operated by one private individual. No data is sold, and no advertising is shown.</p>
-
-  <h2>1. Who is responsible</h2>
-  <p><strong>Data controller:</strong> Omar Karzon, Aarhus, Denmark<br>
-  <strong>Contact:</strong> <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
+  <h2 id="contact">1. Who is responsible</h2>
+  <p>The data controller is Omar Karzon, Aarhus, Denmark<br>
+  Contact us at <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
   <p>You may write in Danish or English.</p>
 
   <h2>2. Age requirement</h2>
-  <p>Hikma is intended for users aged 16 and over. If you are under 16, please do not create an account or use the AI chat.</p>
+  <p>Deen Room is intended for users aged 16 and over. If you are under 16, please do not create an account or use the AI chat.</p>
 
-  <h2>3. What the app processes, and why</h2>
-
-  <h3>3.1 Stored on your phone</h3>
-  <p>Everything Hikma knows about you is written to your phone's app storage:</p>
+  <h2 id="data">3. What the app processes and why</h2>
+  <h3>3.1 Data stored on your phone</h3>
+  <p>Depending on the features you use, the app may store the following on your phone.</p>
   <ul>
-    <li>Your chosen language, city, calculation method, and Asr madhab</li>
-    <li>Your location, if you allow the app to use it</li>
-    <li>Reading position, reading history, and Quran display preferences</li>
-    <li>Notification settings</li>
-    <li>Downloaded Quran text and audio</li>
-    <li><strong>Your AI chat history</strong></li>
-    <li>Counters for days active and prayers marked</li>
+    <li>Your language, city, prayer calculation method, school of law, appearance and notification settings.</li>
+    <li>Your last location, including coordinates when available.</li>
+    <li>Reading positions, history, bookmarks, favourites, quiz results, Quran display preferences, usage counters and prayers marked.</li>
+    <li>Downloaded Quran text and audio, hadith files and any custom adhan audio you import.</li>
+    <li>Your consent choices and, if you opt in, your saved AI conversations.</li>
   </ul>
-  <p>None of it is backed up to Google Drive — Android backup is switched off for Hikma. When you uninstall the app, everything stored on the phone is gone.</p>
-  <p><strong>Three things never leave your phone, even with an account:</strong> your coordinates, your downloaded audio, and your AI chat history. Most of the rest is copied to your account if you create one — see section 3.4.</p>
+  <p>Android’s automatic backup is disabled. If you export data and save or share a copy elsewhere, that copy is separate from the app’s storage.</p>
 
-  <h3>3.2 Calculated on your phone, without sending anything</h3>
-  <p><strong>Prayer times</strong> are calculated on your device from your coordinates, the date, and your chosen method and madhab. None of that is sent anywhere. Your position is used locally and does not leave the phone for this purpose.</p>
-  <p><strong>The Hijri date</strong> is likewise converted on your device.</p>
-  <p><strong>Qibla direction</strong> is calculated on your device from your coordinates and the compass sensor.</p>
-  <p><strong>Prayer notifications</strong> use Android's exact-alarm permission (SCHEDULE_EXACT_ALARM) so reminders fire at the precise minute of the prayer time. The permission schedules alarms on your device only; nothing is sent anywhere. On some phones you can revoke it in system settings, in which case reminders may arrive a few minutes late.</p>
+  <h3>3.2 Calculations and reminders</h3>
+  <p>The app uses your location and date to select a local timetable or calculate prayer times on your phone using your settings. The Hijri date and Qibla direction are also calculated locally. Qibla uses your coordinates and device sensors.</p>
+  <p>Prayer reminders are scheduled on the device. Android’s exact-alarm permission allows reminders at the scheduled minute. Turning it off can delay reminders.</p>
 
-  <h3>3.3 Sent to services in order to work</h3>
-  <p><strong>Finding your city.</strong> If you let the app determine your location, Android's own geocoder converts your coordinates into a city name. On most phones that is Google Play Services, which makes its own request with those coordinates. This happens inside Android and cannot be routed through Hikma's server.</p>
-  <p><strong>Quran text and translations.</strong> Requests go to Hikma's own server, which fetches the text from the Quran Foundation API and passes it back. The Quran Foundation sees Hikma's server, not you.</p>
-  <p><strong>Quran audio.</strong> Recitation files are fetched directly by your phone from the Quran Foundation's audio service (api.qurancdn.com) and the file hosts it designates — currently download.quranicaudio.com and verses.quran.com — with cdn.islamic.network as a fallback. Because the audio is fetched by your device itself, these hosts see your IP address and which surah you are listening to. They do not receive your name, account, or coordinates.</p>
-  <p><strong>AI chat.</strong> See section 4.</p>
-  <p><strong>Error reports.</strong> If the app crashes — or detects an internal error it can recover from — a technical report is sent to Google Crashlytics. It contains the error message and stack trace, device and operating-system details collected by Crashlytics, and a Firebase installation identifier. It does not include your account identifier, your chat messages, or your location. Reports are retained by Google for 90 days.</p>
+  <h3 id="network">3.3 Network requests and diagnostics</h3>
+  <p><strong>Location.</strong> If you allow location access, the app can pass coordinates to your device’s geocoding service to find a city name. When you select a city, the app can look up its coordinates through the same service. This may involve a network request to a provider such as Google Play services. Your precise coordinates are excluded from normal account sync.</p>
+  <p><strong>Prayer timetables.</strong> Where catalogue updates are enabled, the device requests common timetable files. These requests are independent of your position and school of law.</p>
+  <p><strong>Quran text and translations.</strong> Requests travel through the Deen Room server to the Quran Foundation API. The provider receives the request from our server.</p>
+  <p><strong>Quran audio.</strong> Your phone can request recordings directly from the Quran Foundation’s audio service at api.qurancdn.com and audio hosts such as verses.quran.com. The host can see your IP address and which recording you request.</p>
+  <p><strong>Hadith.</strong> Your phone may fetch books, chapters and translation files from content hosts such as jsDelivr and GitHub. They can see your IP address and the file requested. See <a href="sources.html">sources and licences</a> for the content credits.</p>
+  <p><strong>Crash reports.</strong> Google Crashlytics receives crash and diagnostic reports, including technical device and operating system details and an installation identifier. The app uses predefined diagnostic codes for handled errors. The crash reporting software can also collect details of an unexpected crash, including a stack trace.</p>
 
-  <h3>3.4 Stored in the cloud if you create an account</h3>
-  <p>Creating an email/password account is optional. Subscription features may require a temporary, pseudonymous Firebase authentication identity even if you do not create an account.</p>
-  <p>If you sign up with email and password, the following is stored in Google Cloud Firestore so it can be restored on a new device: your name and email address, your language, calculation method and madhab, your city and country by name, theme, reminder settings, favourite duas, your last surah and reading position, your three most recent reading positions and per-surah reading timestamps, font size and display preference, whether you have seen the reader guide, prayer tracking, app usage counters, and your consent record.</p>
-  <p>Two things are deliberately excluded:</p>
+  <h3 id="account">3.4 Optional account sync</h3>
+  <p>When you register with an email address and password, Firebase Authentication manages your login. The app uses Google Cloud Firestore to restore the following data on devices where you sign in.</p>
   <ul>
-    <li><strong>Your chat history.</strong> It stays on your phone only.</li>
-    <li><strong>Your coordinates.</strong> Only the city and country names are stored, never the latitude and longitude.</li>
+    <li>Your email address, name if provided, profile dates, language, chosen city and country, prayer method, school of law, theme and reminders.</li>
+    <li>Saved favourites and Quran bookmarks, the last surah and reading position, three recent positions, reading times by surah, font size, display preference and whether you have seen the reader guide.</li>
+    <li>Prayer tracking, app usage counters and consent records.</li>
   </ul>
+  <p>Normal account sync excludes your saved chat history, precise coordinates and downloaded audio. See <a href="#ai">AI chat</a> for how recent messages are used when you ask a question, and <a href="#rights">your rights</a> for what is included in a personal export.</p>
 
-  <h3>3.5 Subscriptions and purchase verification</h3>
-  <p>Hikma (also listed as DeenRoom) offers optional Premium subscriptions. Google Play, or the App Store when available, handles the payment and billing details under its own terms. Hikma does not receive your full card details.</p>
+  <h3 id="billing">3.5 Subscriptions and guest billing</h3>
+  <p>Deen Room offers optional Premium subscriptions. Google Play, or the App Store when available, handles payment under its own terms. Deen Room does not receive your full card details.</p>
+  <p>When billing is available, the app checks your store region to determine which features to show. This can happen when you open the home screen, before you make a purchase. If you are signed in, the app uses your Firebase user ID. For guests, it can create a separate anonymous Firebase identity that can persist between visits. You can <a href="delete-account.html#help">ask for help deleting a guest billing identity</a>.</p>
   <p>We use RevenueCat to manage subscriptions and verify purchase status. When billing is used, RevenueCat receives the pseudonymous Firebase user identifier used for billing, purchase tokens or receipts, product and transaction identifiers, subscription status and dates, and technical information associated with the SDK and service requests. This can occur when checking available products or restoring purchases, not only after paying. We do not intentionally send your chat messages, precise location, name or email to RevenueCat.</p>
-  <p>Hikma's server verifies your subscription against RevenueCat. To enforce AI limits and prevent abuse, Firestore stores hashed user/subscription quota identifiers, request identifiers, counts, aggregate spending, processing status and expiry timestamps. These records do not contain the question or answer. Account deletion does not itself cancel a store subscription; see <a href="terms.html#subscriptions">subscription terms</a>.</p>
-  <p>Processing necessary to provide and manage your requested subscription is based on Article 6(1)(b) GDPR; fraud prevention and service integrity use our legitimate interests under Article 6(1)(f), and legally required records use Article 6(1)(c) where applicable. These purposes do not replace the separate explicit consent required for religious AI chat.</p>
+  <p>The Deen Room server checks your subscription with RevenueCat. To apply AI limits and prevent abuse, Firestore stores hashed user and subscription identifiers, hashed request identifiers, counts, aggregate spending, processing status and expiry dates. These quota records exclude questions and answers. See <a href="terms.html#subscriptions">subscription terms</a> for cancellation details.</p>
+  <p>Processing necessary to provide and manage your requested subscription is based on Article 6(1)(b) GDPR. Fraud prevention and service integrity use our legitimate interests under Article 6(1)(f), and legally required records use Article 6(1)(c) where applicable. These purposes do not replace the separate explicit consent required for religious AI chat.</p>
 
-  <h2>4. The AI chat and religious beliefs</h2>
-  <p>This section matters most, so it is written plainly.</p>
-  <p>When you ask Hikma a question, you are usually asking about religion. Under the GDPR, information revealing religious belief is a <em>special category</em> of personal data (Article 9). That is not a warning — it is the point of the app. Hikma exists so you can ask religious questions.</p>
-  <p>Because of that, Hikma asks for your explicit consent before the chat can be used at all.</p>
+  <h2 id="ai">4. AI chat and religious beliefs</h2>
+  <p>Your questions, prayer records and reading activity may reveal religious beliefs. Under Article 9 of the GDPR, information revealing religious beliefs is a special category of personal data. Deen Room asks for your explicit consent before you can use AI chat.</p>
 
   <h3>4.1 What happens to your question</h3>
-  <p>Your question is sent to Hikma's own server, hosted with Render in Frankfurt, Germany. The server adds verified Quran verses where relevant, then forwards the request to Anthropic, which generates the answer. The answer streams back to your phone.</p>
-  <p>What is sent to Anthropic: your question, up to eight earlier turns of the same conversation, and a language code. Not your name, account, or location.</p>
-  <p>Hikma's server does not store your question or the answer. It is processed and passed on. The server's hosting provider (Render) keeps standard service logs — request metadata such as your IP address, timestamp, and path, together with the server's own operational log lines about errors and security events. Those log lines never contain your question or the answer. Render's logs are kept for 7 days.</p>
-  <p>Anthropic deletes API inputs and outputs within 30 days. If a request is flagged as violating Anthropic's usage policy, Anthropic may retain it longer under its own safety terms. Anthropic does not use API data to train its models.</p>
+  <p>When you send a question, the app sends it with language information and up to eight earlier messages from the same conversation to the Deen Room server hosted by Render in Frankfurt, Germany. The server checks access, adds verified Quran verses when relevant and forwards the request to Anthropic to generate an answer.</p>
+  <p>The app does not add your name, account details or location to the question for Anthropic. Information you type yourself can be included. Recent messages can be sent for context even when you choose not to save the conversation on your phone.</p>
+  <p>The server processes the conversation without creating a chat archive. Service logs at Render can include your IP address, the time and path of a request, security events and error details from service providers.</p>
+  <p>Anthropic’s standard API policy is to remove prompts and answers within 30 days. Exceptions include legal requirements, policy enforcement and different contractual settings. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s retention policy</a>.</p>
 
   <h3>4.2 Your two choices</h3>
-  <p>AI chat requires an eligible Premium subscription or trial, in addition to consent. Before your first message, you are asked to consent to two things separately:</p>
+  <p>AI chat requires an eligible Premium subscription or trial in a supported region. The app asks you to choose separately whether to send messages and whether to save conversations.</p>
   <ol>
-    <li><strong>Send my questions to the AI.</strong> Required for the chat to function. Without this, the chat is unavailable and no message is sent anywhere.</li>
-    <li><strong>Remember my conversations on this phone.</strong> Optional. If you decline, the chat works but nothing is saved — each session starts fresh.</li>
+    <li><strong>Send my questions to the AI.</strong> This permission is required for chat. Without it, the app does not send AI questions.</li>
+    <li><strong>Remember my conversations on this phone.</strong> This is optional. If you decline, the app does not save conversations for later sessions.</li>
   </ol>
-  <p>You can change either choice at any time. See section 4.3.</p>
-
-  <h3>4.3 If you withdraw consent</h3>
-  <ul>
-    <li>Withdrawing choice 2 deletes your stored conversations. The chat continues to work.</li>
-    <li>Withdrawing choice 1 disables the chat and deletes all stored conversations.</li>
-  </ul>
-  <p>Withdrawal is as easy as giving consent, and it takes effect immediately.</p>
-  <p>Your consent choices are part of your account data, so a decision made on one device carries over to your other devices, and withdrawal on one device takes effect on the others once they sync. Two edge cases are worth knowing. If you withdraw consent while offline and the device never connects again, the copy in your account still shows the earlier consent — write to the address in section 1 and it will be corrected. And "Delete data on this phone" is not a withdrawal: it clears this device, but signing in again restores your account data, including your consent record. To withdraw, use the consent switches; to remove everything, delete your account.</p>
-
+  <h3 id="withdraw">4.3 Changing your choices</h3>
+  <p>Open <strong>Profile → Settings → Data &amp; privacy</strong> to withdraw permission. Turning off history clears saved conversations on that device. You can continue chatting. Withdrawing AI consent disables chat and clears saved conversations.</p>
+  <p>If you have an account, consent changes reach other devices when they sync. If the device stays offline, the account can retain an earlier choice. You can <a href="#contact">contact us</a> to correct it. Clearing local app data leaves the cloud consent record in place. Signing in again can restore that record.</p>
   <h3>4.4 Legal basis</h3>
-  <p>For the AI chat, Hikma relies on your <strong>explicit consent</strong> under Article 9(2)(a), together with your <strong>consent</strong> as the general legal basis under Article 6(1)(a).</p>
+  <p>For the AI chat, Deen Room relies on your <strong>explicit consent</strong> under Article 9(2)(a), together with your <strong>consent</strong> as the general legal basis under Article 6(1)(a).</p>
   <p>For the existing optional Quran, settings and account features, the stated legal basis is consent under Article 6(1)(a). Subscription and service-integrity processing is described separately in section 3.5.</p>
 
-  <h2>5. Who receives data, and where</h2>
-  <div class="tablewrap">
-    <table>
-      <thead>
-        <tr><th>Recipient</th><th>What they receive</th><th>Location</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Render, Inc.</td><td>Hosting Hikma's server; sees your IP for Quran text and chat requests</td><td>Frankfurt, Germany (EU)</td></tr>
-        <tr><td>Google (Firebase)</td><td>Account or guest authentication, cloud storage, crash reports, AI quota and security records</td><td>Firestore: EU (eur3); other services according to Google</td></tr>
-        <tr><td><a href="https://www.revenuecat.com/privacy">RevenueCat</a></td><td>Billing user identifier, transaction and subscription records, SDK/service technical information</td><td>United States and other service locations</td></tr>
-        <tr><td>Google Play / Apple App Store (where available)</td><td>Store account, payment and transaction data processed by the store</td><td>According to the store provider</td></tr>
-        <tr><td>Anthropic PBC</td><td>Your chat question and recent turns</td><td>United States</td></tr>
-        <tr><td>Quran Foundation</td><td>Which verses are requested, from Hikma's server</td><td>Not stated by the provider</td></tr>
-        <tr><td>Quran audio hosts</td><td>Your IP and which surah you play</td><td>Not stated by the providers</td></tr>
-        <tr><td>Google Play Services</td><td>Your coordinates, when a city name is looked up</td><td>Determined by Google</td></tr>
-        <tr><td>Google Play Integrity</td><td>Device and app integrity signals, when the app verifies its authenticity (builds installed from Google Play)</td><td>Determined by Google</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p>Hikma's server and your account data are hosted inside the EU.</p>
+  <h2 id="providers">5. Who receives data and where</h2>
+  <table>
+    <thead><tr><th scope="col">Recipient</th><th scope="col">What they receive</th><th scope="col">Location</th></tr></thead>
+    <tbody>
+      <tr><td>Render, Inc.</td><td>IP address and request metadata for the Deen Room server. The server processes Quran text requests, subscription checks and AI requests.</td><td data-label="Location">Frankfurt, Germany (EU)</td></tr>
+      <tr><td>Google Firebase</td><td>Sign-in and guest billing identities, synced account data, crash reports, AI usage and security records.</td><td data-label="Location">Firestore in the EU (eur3). Other services follow Google’s arrangements.</td></tr>
+      <tr><td><a href="https://www.revenuecat.com/privacy">RevenueCat</a></td><td>Billing identifier, transaction and subscription records, and technical information from the app.</td><td data-label="Location">United States and other service locations</td></tr>
+      <tr><td>Google Play and, where available, the Apple App Store</td><td>Store account, payment and transaction data processed by the store.</td><td data-label="Location">Determined by the store provider</td></tr>
+      <tr><td>Anthropic PBC</td><td>Your AI question, relevant recent messages and language information.</td><td data-label="Location">United States</td></tr>
+      <tr><td>Quran Foundation</td><td>Text and verse requests from our server. Your phone also contacts its audio service directly.</td><td data-label="Location">Not stated by the provider</td></tr>
+      <tr><td>Quran audio hosts</td><td>Your IP address and the requested recitation.</td><td data-label="Location">Not stated by the providers</td></tr>
+      <tr><td>Hadith file hosts, including jsDelivr and GitHub</td><td>Your IP address and requested book, chapter or translation file.</td><td data-label="Location">Depends on the host</td></tr>
+      <tr><td>Prayer timetable host, when updates are enabled</td><td>Your IP address and a request for the common timetable catalogue or update files.</td><td data-label="Location">Depends on the host</td></tr>
+      <tr><td>Device geocoding service, such as Google Play services</td><td>Coordinates to look up a place name, or a city and country to look up coordinates.</td><td data-label="Location">Determined by the device service</td></tr>
+      <tr><td>Google Play Integrity</td><td>Device and app integrity signals used for authenticity checks on Google Play builds.</td><td data-label="Location">Determined by Google</td></tr>
+    </tbody>
+  </table>
+  <p>The Deen Room server is hosted in Frankfurt, Germany. Providers can process data outside the EU as described below.</p>
   <p><strong>Transfers outside the EU.</strong> Anthropic processes data in the United States. Render, Inc. and Google are US-incorporated companies even where their servers sit in Europe. The providers' applicable data processing agreements and transfer safeguards, including Standard Contractual Clauses where applicable, govern international transfers. RevenueCat describes its safeguards in its <a href="https://www.revenuecat.com/dpa">Data Processing Addendum</a>.</p>
 
-  <h2>6. How long data is kept</h2>
-  <p><strong>On your phone:</strong> until you delete it, clear the app's data, or uninstall the app.</p>
-  <p><strong>In the cloud:</strong> until you delete your account. Deleting your account removes your Firestore documents and your Firebase login.</p>
-  <p><strong>At Anthropic:</strong> inputs and outputs are deleted within 30 days, longer only if a request is flagged under Anthropic's usage policy.</p>
-  <p><strong>Server logs at Render:</strong> 7 days.</p>
-  <p><strong>Crash and error reports:</strong> 90 days (Google Crashlytics).</p>
-  <p><strong>AI usage ledger:</strong> daily quota and request records expire after the daily window plus a short buffer (two days from the UTC day start); daily spending records expire after seven days and monthly spending records after 65 days from their last write. Automated deletion may occur after expiry.</p>
-  <p><strong>Subscription records:</strong> retained as needed to verify, restore and administer purchases and resolve disputes or meet legal obligations. Store and RevenueCat retention may differ from local app storage. Contact support to request access or deletion of billing identifiers and associated records, subject to necessary retention.</p>
+  <h2 id="retention">6. How long data is kept</h2>
+  <p><strong>On your phone.</strong> Local data remains until you delete it, clear app storage or uninstall the app. Exported copies that you saved or shared elsewhere are separate.</p>
+  <p><strong>In the cloud.</strong> Registered account data stays in Firestore until you delete the account. The separate guest billing identity and subscription, diagnostic and quota records have their own deletion processes.</p>
+  <p><strong>At Anthropic.</strong> The standard period and exceptions are described in <a href="#ai">AI chat and religious beliefs</a>.</p>
+  <p><strong>Service logs and diagnostics.</strong> Render’s <a href="https://render.com/docs/logging">log retention period</a> depends on the workspace plan and ranges from 7 to 30 days. <a href="https://firebase.google.com/support/privacy">Firebase Crashlytics</a> begins removing crash traces and related identifiers after 90 days. Removal from live systems and backups takes additional time.</p>
+  <p><strong>AI usage records.</strong> The app’s server sets daily quota and request records to expire two days after the start of the UTC day. It sets daily spending records to expire seven days after the last reservation and monthly spending records to expire after 65 days. Actual deletion can occur after the recorded expiry.</p>
+  <p><strong>Subscription records.</strong> Records are retained as needed to verify, restore and administer purchases and resolve disputes or meet legal obligations. Store and RevenueCat retention may differ from local app storage. Contact support to request access or deletion of billing identifiers and associated records, subject to necessary retention.</p>
 
-  <h2>7. Deleting your data</h2>
-  <p>Hikma has three separate actions. They do different things, so read which one you want.</p>
-  <p><strong>Delete data on this phone</strong> (Settings → Data and privacy)<br>
-  Clears settings, favourites, reading position, chat history, downloaded audio, and any export files created on this device. It does <em>not</em> log you out, and it does <em>not</em> touch anything stored in your account.</p>
-  <p><strong>Log out</strong> (Profile)<br>
-  Ends your session on this device. Your data remains, both on the phone and in your account.</p>
-  <p><strong>Delete account</strong> (Profile → Delete account)<br>
-  Removes your Firestore documents, your Firebase login, <em>and</em> the app data on this device. Downloaded audio files are the one exception — they remain until you clear them with the button above or uninstall the app. Deleting your account cannot be undone.</p>
-  <p>Uninstalling the app removes everything stored on the phone, but not your account. Neither uninstalling nor deleting your account automatically cancels your subscription. Cancel it in the store where you purchased it. Contact support if you also want billing records removed; necessary transaction and legal records may be retained.</p>
-
-  <h2>8. Your rights</h2>
-  <p>Under the GDPR you have the right to:</p>
+  <h2 id="deletion">7. Deleting your data</h2>
+  <p>See <a href="delete-account.html">how to delete an account or request help by email</a>, including <a href="delete-account.html#guest">help with a guest billing identity</a>.</p>
   <ul>
-    <li><strong>Access</strong> your data. Settings → Data and privacy → Export my data writes a machine-readable JSON file with everything Hikma has recorded about you: your profile, settings, favourites, reading history, prayer tracking, usage counters, consent record, your cached location (including coordinates, if you granted location access), and your full chat history as a separate field. Technical caches and downloaded audio files are not included — they contain no personal data. The file is created on your phone and shared only where you choose to send it.</li>
+    <li><strong>Delete data on this phone</strong> in Profile → Settings → Data &amp; privacy clears the active profile’s local data, downloaded Quran audio, downloaded hadith and app-held exports. Downloads and exports can be shared across profiles. You stay signed in and your cloud data remains.</li>
+    <li><strong>Log out</strong> in Profile ends the current session. Your data remains on the phone and in your account.</li>
+    <li><strong>Delete account</strong> in Profile → Settings → Account removes the selected registered login, its synced profile, any legacy cloud chat records and local profile data on this device. Shared downloads, exports and copies on other devices can remain. Account deletion is permanent.</li>
+  </ul>
+  <p>Removing the app, clearing local data or deleting an account leaves subscriptions and trials active. <a href="delete-account.html#subscription">Manage or cancel through the store</a>.</p>
+
+  <h2 id="rights">8. Your rights</h2>
+  <p>Under the GDPR you have the following rights.</p>
+  <ul>
+    <li><strong>Access your data.</strong> Under Profile → Settings → Data &amp; privacy, choose <strong>Export my data</strong>. The JSON file can include your profile, settings, favourites, reading activity, prayer tracking, usage counters, consent record, cached location with coordinates and saved chat history. Downloaded audio and technical caches are excluded. Your phone lets you choose where to share it.</li>
     <li><strong>Rectify</strong> inaccurate data. Edit your profile in the app, or write to the address in section 1.</li>
-    <li><strong>Erase</strong> your data. See section 7.</li>
+    <li><strong>Erase your data.</strong> See <a href="#deletion">deleting your data</a>.</li>
     <li><strong>Data portability.</strong> The export file is machine-readable JSON.</li>
-    <li><strong>Withdraw consent</strong> at any time. See section 4.3.</li>
+    <li><strong>Withdraw consent</strong> at any time. See <a href="#withdraw">changing your choices</a>.</li>
     <li><strong>Object</strong> to processing, and to <strong>restrict</strong> it.</li>
     <li><strong>Complain</strong> to a supervisory authority. In Denmark that is Datatilsynet (<a href="https://www.datatilsynet.dk">datatilsynet.dk</a>).</li>
   </ul>
@@ -268,26 +192,21 @@
 
   <h2>9. Security</h2>
   <ul>
-    <li>Communication with all services uses encrypted connections (HTTPS).</li>
-    <li>Account data in Firestore is readable and writable only by the account it belongs to, enforced by server-side rules.</li>
-    <li>Android's automatic cloud backup is switched off, so app data does not end up in your Google Drive.</li>
-    <li>Secret API keys for the Quran Foundation, Anthropic and RevenueCat are held on Hikma's server, not in the app. RevenueCat's public store SDK key is part of the app.</li>
-    <li>Requests to Hikma's server carry an app-authenticity token issued by Firebase App Check, so the server only answers the genuine app. The token attests the app installation, not you. To issue that token on builds installed from Google Play, Google Play services evaluates the integrity of the app and device (Google Play Integrity) and processes device signals for that purpose, under Google's terms.</li>
+    <li>The app uses HTTPS to contact the Deen Room server. Firestore rules restrict access to each profile to its authenticated owner.</li>
+    <li>Android’s automatic cloud backup is disabled for Deen Room.</li>
+    <li>Secret API keys for the Quran Foundation, Anthropic and RevenueCat stay on our server. The app contains the public RevenueCat store key.</li>
+    <li>Firebase App Check verifies app authenticity for protected requests. On Google Play builds, Google Play Integrity processes app and device signals for this purpose.</li>
   </ul>
-  <p>Hikma is built and maintained by one person. Security measures are proportionate to that, and this policy does not claim otherwise.</p>
 
   <h2>10. Children</h2>
-  <p>Hikma is not directed at children under 16 and does not knowingly collect data from them. If you believe a child under 16 has created an account, write to the address in section 1 and it will be deleted.</p>
+  <p>Deen Room is not directed at children under 16 and does not knowingly collect data from them. If you believe a child under 16 has created an account, write to the address in section 1 and it will be deleted.</p>
 
   <h2>11. Changes to this policy</h2>
-  <p>The version at the top of this page is the date it took effect. If the policy changes in a way that affects what you consented to, you will be asked to consent again in the app before continuing to use the AI chat.</p>
-  <p>Previous versions are available on request.</p>
-
+  <p>If a change affects what you consented to, the app will ask for your consent again before you continue using AI chat. Previous versions are available on request.</p>
 </main>
-
 <footer class="wrap">
-  <p>Hikma · Privacy Policy · Version: 2026-12-09</p>
+  <p>Deen Room · Privacy policy</p>
+  <p>For help in Danish or English, email <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>.</p>
 </footer>
-
 </body>
 </html>
