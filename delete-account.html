@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete your account · Hikma</title>
-  <meta name="description" content="How to delete your Hikma account and all associated data, either in the app or by request." />
+  <title>Delete your account · Deen Room</title>
+  <meta name="description" content="How to delete your Deen Room account or guest identity, manage your subscription separately, and request deletion of data." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet" />
@@ -14,7 +14,7 @@
     body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:17px; line-height:1.6; }
     .display { font-family:"Marcellus",Georgia,serif; font-weight:400; letter-spacing:0.01em; }
     header { background:var(--green); color:#fff; padding:2.4rem 1.5rem 2rem; text-align:center; }
-    .wordmark { font-family:"Marcellus",Georgia,serif; font-size:1.9rem; letter-spacing:0.42em; margin:0; text-indent:0.42em; }
+    .wordmark { font-family:"Marcellus",Georgia,serif; font-size:1.9rem; letter-spacing:0.22em; margin:0; text-indent:0.22em; }
     .rule { width:56px; height:2px; background:var(--gold); border:0; margin:0.9rem auto 0.8rem; }
     .tagline { font-style:italic; font-size:0.95rem; color:rgba(255,255,255,0.82); margin:0; }
     main { max-width:640px; margin:0 auto; padding:2.6rem 1.5rem 3.5rem; }
@@ -26,56 +26,76 @@
     ol.steps { list-style:none; counter-reset:step; margin:0; padding:0; }
     ol.steps li { counter-increment:step; position:relative; padding:0.15rem 0 0.9rem 3rem; min-height:2rem; }
     ol.steps li::before { content:counter(step); position:absolute; left:0; top:0; width:2rem; height:2rem; border-radius:50%; background:var(--green); color:#fff; font-family:"Marcellus",Georgia,serif; font-size:0.95rem; display:flex; align-items:center; justify-content:center; }
-    .path { font-weight:600; color:var(--green-deep); white-space:nowrap; }
+    .path { font-weight:600; color:var(--green-deep); overflow-wrap:anywhere; }
     ul.plain { margin:0; padding-left:1.2rem; }
     ul.plain li { margin-bottom:0.5rem; }
     a { color:var(--green); text-decoration:underline; text-underline-offset:2px; }
     .note { background:rgba(16,94,81,0.05); border-left:3px solid var(--gold); padding:0.9rem 1.1rem; border-radius:0 6px 6px 0; color:var(--muted); font-size:0.96rem; margin:0; }
-    .email { font-weight:600; white-space:nowrap; }
+    .email { font-weight:600; overflow-wrap:anywhere; }
     footer { max-width:640px; margin:0 auto; padding:1.6rem 1.5rem 3rem; border-top:1px solid var(--hair); color:var(--muted); font-size:0.85rem; }
     footer p { margin:0.2rem 0; }
-    @media (max-width:480px){ body{font-size:16px;} h1.display{font-size:1.7rem;} .wordmark{font-size:1.55rem; letter-spacing:0.34em;} }
+    @media (max-width:480px){ body{font-size:16px;} h1.display{font-size:1.7rem;} .wordmark{font-size:1.55rem; letter-spacing:0.18em;} }
   </style>
 </head>
 <body>
   <header>
-    <p class="wordmark">HIKMA</p>
+    <p class="wordmark">DEEN ROOM</p>
     <hr class="rule" />
     <p class="tagline">Your Islamic companion</p>
   </header>
   <main>
     <h1 class="display">Delete your account</h1>
-    <p class="lede">You can delete your Hikma account and everything stored with it at any time. There are two ways to do it.</p>
+    <p class="lede">You can delete your Deen Room account or guest profile at any time. If you used the app under its former name, Hikma, the same steps apply.</p>
     <section>
-      <h2 class="display">Delete it in the app</h2>
-      <p>This removes your account and its data right away. It cannot be undone.</p>
+      <h2 class="display">Delete a registered account in the app</h2>
+      <p>When deletion is complete, it removes your account and the profile data described below. It cannot be undone. An Internet connection is needed to remove cloud data.</p>
       <ol class="steps">
-        <li>Open Hikma and go to the <span class="path">Profile</span> tab.</li>
+        <li>Open Deen Room and go to the <span class="path">Profile</span> tab.</li>
         <li>Tap <span class="path">Settings</span>.</li>
         <li>Under <span class="path">Account</span>, tap <span class="path">Delete account</span>.</li>
         <li>Enter your password and confirm.</li>
       </ol>
     </section>
     <section>
+      <h2 class="display">If you use Deen Room as a guest</h2>
+      <p>For a local-only guest with no account, go to <span class="path">Profile</span> → <span class="path">Settings</span> → <span class="path">Data &amp; privacy</span> → <span class="path">Delete data on this phone</span>. This clears app data on the phone without removing any purchase records.</p>
+      <p>Some features create a temporary authentication identity for a guest. If <span class="path">Delete account</span> appears under <span class="path">Settings</span> → <span class="path">Account</span>, open it and follow the guest identity deletion confirmation. You do not need a password to delete a guest profile. If you cannot complete the deletion or no longer have that device, contact us for help identifying the relevant records.</p>
+      <p class="note">Deleting local data alone does not delete a cloud identity or cancel a subscription.</p>
+    </section>
+    <section>
+      <h2 class="display">Manage or cancel your subscription separately</h2>
+      <p><strong>Deleting the account, deleting data on your phone or uninstalling Deen Room does not cancel an active subscription or trial.</strong> Manage or cancel it using the store account where it was purchased, before the next renewal or the trial ends.</p>
+      <ul class="plain">
+        <li><a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a></li>
+        <li><a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> (if purchased through the App Store when available)</li>
+      </ul>
+      <p>See our <a href="terms.html#subscriptions">subscription terms</a> for further information.</p>
+    </section>
+    <section>
       <h2 class="display">Or ask us to delete it</h2>
-      <p>If you can't sign in, email us from the address on your account and we'll delete it for you:</p>
+      <p>If you cannot sign in to a registered account, email us from the address linked to your account to request account and data deletion:</p>
       <p><a class="email" href="mailto:Hikma.service@outlook.com?subject=Account%20deletion%20request">Hikma.service@outlook.com</a></p>
-      <p class="note">Please send the request from the email address linked to your account so we can verify it's you. We'll delete your account and data within 30 days and confirm by email.</p>
+      <p class="note">Please send the request from the email address linked to your account so we can verify it is yours. We will process your account deletion request within 30 days and confirm by email. Guests without a registered address can contact us to determine how we can identify the relevant records. Please do not send your password or payment card details.</p>
     </section>
     <section>
       <h2 class="display">What gets deleted</h2>
       <ul class="plain">
-        <li>Your sign-in and profile</li>
+        <li>Your sign-in or temporary authentication identity and profile</li>
         <li>Your synced data: saved du'as and favorites, app settings, and chat history</li>
-        <li>Data stored on your device for the account</li>
+        <li>Local profile data on this device for that identity (downloaded Quran audio is addressed below)</li>
       </ul>
-      <p style="margin-top:1rem;">Once deletion is complete, none of this data is kept. Hikma does not sell your data or share it for advertising.</p>
+      <p style="margin-top:1rem;">Downloaded Quran audio remains on your device until you delete local app data or uninstall Deen Room. Clearing another device may be necessary to remove local copies there.</p>
+    </section>
+    <section>
+      <h2 class="display">Data that may be retained</h2>
+      <p>Subscription and transaction records may be retained as needed to verify, restore or administer purchases, resolve disputes or comply with legal obligations. Google Play, Apple and RevenueCat may have different retention periods. You can contact us to request deletion of billing identifiers and associated records, subject to necessary retention.</p>
+      <p>As described in the <a href="./">privacy policy</a>, technical crash and error reports are retained by Google Crashlytics for 90 days. AI quota and spending records expire on separate schedules. Anthropic ordinarily deletes API inputs and outputs within 30 days, subject to its safety terms. These records are distinct from the profile and synced data deleted by the account-deletion process.</p>
     </section>
   </main>
   <footer>
-    <p>Hikma — Islamic companion app</p>
+    <p>Deen Room — Islamic companion app</p>
     <p>Questions: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
-    <p>Last updated: 19 July 2026</p>
+    <p>Last updated: 22 December 2026</p>
   </footer>
 </body>
 </html>
