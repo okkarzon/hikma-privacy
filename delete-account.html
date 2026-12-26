@@ -1,81 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete your account · Hikma</title>
-  <meta name="description" content="How to delete your Hikma account and all associated data, either in the app or by request." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your account · Deen Room</title>
+  <meta name="description" content="How to delete a registered Deen Room account, clear data on your phone or request help with a separate guest billing identity.">
   <style>
-    :root { --green:#105E51; --green-deep:#0B4A3F; --gold:#C9A24B; --paper:#FAF8F3; --ink:#1E241F; --muted:#5E655E; --hair:rgba(16,94,81,0.16); }
-    * { box-sizing:border-box; }
-    body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; font-size:17px; line-height:1.6; }
-    .display { font-family:"Marcellus",Georgia,serif; font-weight:400; letter-spacing:0.01em; }
-    header { background:var(--green); color:#fff; padding:2.4rem 1.5rem 2rem; text-align:center; }
-    .wordmark { font-family:"Marcellus",Georgia,serif; font-size:1.9rem; letter-spacing:0.42em; margin:0; text-indent:0.42em; }
-    .rule { width:56px; height:2px; background:var(--gold); border:0; margin:0.9rem auto 0.8rem; }
-    .tagline { font-style:italic; font-size:0.95rem; color:rgba(255,255,255,0.82); margin:0; }
-    main { max-width:640px; margin:0 auto; padding:2.6rem 1.5rem 3.5rem; }
-    h1.display { font-size:2rem; line-height:1.15; color:var(--green-deep); margin:0 0 0.4rem; }
-    .lede { color:var(--muted); margin:0 0 2.4rem; }
-    section { margin-bottom:2.4rem; }
-    h2.display { font-size:1.25rem; color:var(--green-deep); margin:0 0 0.9rem; padding-bottom:0.5rem; border-bottom:1px solid var(--hair); }
-    p { margin:0 0 1rem; }
-    ol.steps { list-style:none; counter-reset:step; margin:0; padding:0; }
-    ol.steps li { counter-increment:step; position:relative; padding:0.15rem 0 0.9rem 3rem; min-height:2rem; }
-    ol.steps li::before { content:counter(step); position:absolute; left:0; top:0; width:2rem; height:2rem; border-radius:50%; background:var(--green); color:#fff; font-family:"Marcellus",Georgia,serif; font-size:0.95rem; display:flex; align-items:center; justify-content:center; }
-    .path { font-weight:600; color:var(--green-deep); white-space:nowrap; }
-    ul.plain { margin:0; padding-left:1.2rem; }
-    ul.plain li { margin-bottom:0.5rem; }
-    a { color:var(--green); text-decoration:underline; text-underline-offset:2px; }
-    .note { background:rgba(16,94,81,0.05); border-left:3px solid var(--gold); padding:0.9rem 1.1rem; border-radius:0 6px 6px 0; color:var(--muted); font-size:0.96rem; margin:0; }
-    .email { font-weight:600; white-space:nowrap; }
-    footer { max-width:640px; margin:0 auto; padding:1.6rem 1.5rem 3rem; border-top:1px solid var(--hair); color:var(--muted); font-size:0.85rem; }
-    footer p { margin:0.2rem 0; }
-    @media (max-width:480px){ body{font-size:16px;} h1.display{font-size:1.7rem;} .wordmark{font-size:1.55rem; letter-spacing:0.34em;} }
+  :root{--ink:#172e28;--text:#344d45;--green:#0d594a;--deep:#093f35;--gold:#efd197;--paper:#fbfaf7;--line:#cbdad2;--tint:#edf5ee}
+  *{box-sizing:border-box}
+  html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.62;background:var(--paper);color:var(--text);-webkit-text-size-adjust:100%}
+  body{margin:0;overflow-wrap:anywhere}
+  header{background:var(--deep);color:#fff;border-bottom:3px solid #d5b376}
+  .wrap{max-width:49rem;margin-inline:auto;padding-inline:clamp(1rem,5vw,2rem)}
+  header .wrap{padding-block:2rem 1rem}
+  .brand{margin:0 0 .45rem;font:italic 600 1.35rem Georgia,serif;color:var(--gold)}
+  h1,h2,h3{line-height:1.21;text-wrap:pretty}
+  h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+  h1{font-size:clamp(2rem,4.7vw,2.65rem);margin:.1rem 0 .9rem}
+  .meta{font-size:.875rem;color:#d4e5da;margin:.55rem 0 1rem}
+  nav{display:flex;flex-wrap:wrap;column-gap:1.2rem;margin-top:1rem;border-top:1px solid #487267;padding-top:.45rem}
+  nav a{display:flex;align-items:center;color:#fff;min-height:44px;font-size:.925rem}
+  nav a[aria-current]{color:var(--gold);font-weight:600;text-decoration:none}
+  a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:hover{text-decoration-thickness:2px}
+  a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+  main{padding-block:.8rem 2.7rem}
+  .lead{font-size:1.12em;color:var(--ink);margin:1rem 0}
+  h2{color:var(--green);font-size:1.6em;margin:2.1rem 0 .7rem;border-top:1px solid var(--line);padding-top:1.5rem}
+  h3{font-size:1.06em;margin:1.6rem 0 .45rem;color:var(--ink)}
+  p{margin:.75rem 0}
+  li{margin:.5rem 0}
+  li::marker{font-weight:600;color:var(--green)}
+  ul,ol{padding-inline-start:1.35em}
+  strong{font-weight:650;color:var(--ink)}
+  .note{padding:1rem 1.2rem;border-inline-start:3px solid #af853b;background:var(--tint);margin:1.25rem 0}
+  .note p:first-child{margin-top:0}
+  .note p:last-child{margin-bottom:0}
+  table{width:100%;border-collapse:collapse;line-height:1.45;margin:1rem 0;font-size:.95em}
+  th,td{padding:.75rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  th{background:var(--tint);color:var(--ink);font-weight:600}
+  td:first-child{font-weight:600;color:var(--ink)}
+  footer{border-top:1px solid var(--line);font-size:.94rem;padding-block:1.25rem 2.5rem}
+  [id]{scroll-margin-top:1rem}
+  @media(max-width:42rem){
+    header .wrap{padding-block:1.35rem .7rem}
+    nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.8rem}
+    nav a{padding:.3rem 0}
+    table,tbody,tr,th,td{display:block}
+    thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    tr{border-bottom:1px solid var(--line);padding:.75rem 0}
+    td{padding:.15rem 0;border:0}
+    td:first-child{color:var(--green);font-size:1.06em}
+    td[data-label]::before{content:attr(data-label) " ";font-weight:600;color:var(--ink)}
+  }
+  @media print{header{background:#fff;color:var(--ink)}.meta,.brand{color:var(--ink)}nav{display:none}h2,h3{break-after:avoid}tr{break-inside:avoid}}
   </style>
 </head>
 <body>
-  <header>
-    <p class="wordmark">HIKMA</p>
-    <hr class="rule" />
-    <p class="tagline">Your Islamic companion</p>
-  </header>
-  <main>
-    <h1 class="display">Delete your account</h1>
-    <p class="lede">You can delete your Hikma account and everything stored with it at any time. There are two ways to do it.</p>
-    <section>
-      <h2 class="display">Delete it in the app</h2>
-      <p>This removes your account and its data right away. It cannot be undone.</p>
-      <ol class="steps">
-        <li>Open Hikma and go to the <span class="path">Profile</span> tab.</li>
-        <li>Tap <span class="path">Settings</span>.</li>
-        <li>Under <span class="path">Account</span>, tap <span class="path">Delete account</span>.</li>
-        <li>Enter your password and confirm.</li>
-      </ol>
-    </section>
-    <section>
-      <h2 class="display">Or ask us to delete it</h2>
-      <p>If you can't sign in, email us from the address on your account and we'll delete it for you:</p>
-      <p><a class="email" href="mailto:Hikma.service@outlook.com?subject=Account%20deletion%20request">Hikma.service@outlook.com</a></p>
-      <p class="note">Please send the request from the email address linked to your account so we can verify it's you. We'll delete your account and data within 30 days and confirm by email.</p>
-    </section>
-    <section>
-      <h2 class="display">What gets deleted</h2>
-      <ul class="plain">
-        <li>Your sign-in and profile</li>
-        <li>Your synced data: saved du'as and favorites, app settings, and chat history</li>
-        <li>Data stored on your device for the account</li>
-      </ul>
-      <p style="margin-top:1rem;">Once deletion is complete, none of this data is kept. Hikma does not sell your data or share it for advertising.</p>
-    </section>
-  </main>
-  <footer>
-    <p>Hikma — Islamic companion app</p>
-    <p>Questions: <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a></p>
-    <p>Last updated: 19 July 2026</p>
-  </footer>
+<header>
+  <div class="wrap">
+    <p class="brand">Deen Room</p>
+    <h1>Delete your account</h1>
+    <p class="meta">Updated 26 December 2026</p>
+    <nav aria-label="Related pages"><a href="index.html">Privacy policy</a><a href="https://okkarzon.github.io/hikma-privacy/terms.html#subscriptions">Subscription terms</a><a aria-current="page" href="delete-account.html">Delete your account</a><a href="https://okkarzon.github.io/hikma-privacy/sources.html">Sources and licences</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <p class="lead">Email <a href="mailto:Hikma.service@outlook.com?subject=Deen%20Room%20deletion%20request">Hikma.service@outlook.com</a> to request deletion of your Deen Room account and associated data. You can make this request without signing in or reinstalling the app.</p>
+  <p>See <a href="#help">what to include in your request</a>, <a href="#registered">delete a registered account in the app</a> or <a href="#guest">remove guest data</a>.</p>
+  <p class="note"><strong>Account deletion does not cancel a subscription or trial.</strong> To stop renewal, <a href="#subscription">cancel through your store</a> separately.</p>
+
+  <h2 id="help">Request deletion by email</h2>
+  <p>Write to <a href="mailto:Hikma.service@outlook.com?subject=Deen%20Room%20deletion%20request">Hikma.service@outlook.com</a> in Danish or English. Tell us what you want deleted and whether you used a test version. We may ask for more information to verify your request.</p>
+  <ul>
+    <li><strong>Registered account.</strong> Write from the address linked to your account if you can. If you have lost access to that address, mention this in your request.</li>
+    <li><strong>Guest billing identity.</strong> Say that you used Deen Room as a guest. You can request deletion of the identifier and associated records even if you no longer have your phone. An email address alone may be insufficient to identify an anonymous guest.</li>
+    <li><strong>Synced data.</strong> You can ask us to remove data synced to your account. To prevent a new upload, turn off <a href="index.html#account">Sync this device</a> on each device where the switch is available. Sign out on older devices that sync automatically.</li>
+    <li><strong>AI answer report.</strong> You can ask us to delete a report separately. Include the approximate date and whether you were signed in or using a guest profile. You can leave out the question and answer.</li>
+  </ul>
+  <p>Please do not send passwords, sign-in codes, full data exports or payment card details. We may be unable to link a guest record to you without a verifiable identifier.</p>
+
+  <h2 id="registered">Delete a registered account in the app</h2>
+  <p>Connect to the internet and sign in to the account you want to delete. Deletion is permanent. If you want a copy of your local data, first choose <strong>Profile → Settings → Data &amp; privacy → Export my data</strong>.</p>
+  <ol>
+    <li>Open <strong>Profile → Settings</strong>.</li>
+    <li>Under <strong>Account</strong>, select <strong>Delete account</strong>.</li>
+    <li>Enter the password for the account shown and select <strong>Delete my account</strong>.</li>
+    <li>Read the warning, select <strong>Delete</strong> and wait for confirmation.</li>
+  </ol>
+  <p>If you see an error, some data may already have been removed. Keep your login details private. Check your connection, try again or <a href="#help">contact support</a>.</p>
+
+  <h2 id="removed">What account deletion removes</h2>
+  <p>When you complete deletion in the app, it removes the following data for the registered account you selected.</p>
+  <ul>
+    <li>Your Firebase sign-in and cloud profile, including synced preferences, favourites, reading and prayer activity, usage counters and consent records.</li>
+    <li>Any chat records left in the cloud by older versions of the app.</li>
+    <li>The profile’s local settings, activity and saved conversations on the phone where you delete the account.</li>
+  </ul>
+  <p>Other profiles, shared downloads and export files can remain on the device. Deleting your account by email cannot clear files from your phone. Check other devices for local copies too. If you can still open the profile on a device, you can <a href="#local">clear its local data</a> there before deleting the account.</p>
+
+  <h2 id="guest">Guest data and billing</h2>
+  <p>To remove local guest data, use <a href="#local">Delete data on this phone</a> while using the guest profile.</p>
+  <p>When you open the home screen, Deen Room may check which features are available in your region. Even without a purchase, this check can create a separate anonymous Firebase identity for billing and use it with RevenueCat.</p>
+  <p>Clearing local data or deleting a registered account leaves that guest billing identity in place. To request its deletion, <a href="#help">contact support</a>. A later check while using the app as a guest may create a new identity.</p>
+
+  <h2 id="local">Delete data on this phone</h2>
+  <p>Choose <strong>Profile → Settings → Data &amp; privacy → Delete data on this phone</strong> and confirm with <strong>Delete</strong>. This clears the current profile’s local data. It also removes downloaded Quran audio, downloaded hadith files and export files held by the app. These files can be shared across profiles on the device.</p>
+  <p>Other profiles keep their local settings and activity. If you are signed in, you stay signed in. Your cloud account remains. On versions with <a href="index.html#account">Sync this device</a>, clearing local data resets that switch to off. Cloud data may return when you enable sync again or sign in on an older version that syncs automatically. To remove the account too, follow the <a href="#registered">account deletion steps</a> or <a href="#help">email us</a>. Remove any copies of exports you saved or shared elsewhere separately.</p>
+  <p>To change how the app saves conversations, see <a href="index.html#withdraw">AI and chat history settings</a>. Clearing history leaves any <a href="#retained">reports of AI answers</a> you submitted on the server.</p>
+
+  <h2 id="subscription">Manage or cancel a subscription</h2>
+  <p>To manage or cancel a subscription, use the store account you used to buy it. Check the renewal or trial deadline in the store.</p>
+  <ul>
+    <li><a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a></li>
+    <li><a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a> (if purchased through the App Store when available)</li>
+  </ul>
+  <p>Uninstalling the app and clearing local data also leave an active subscription or trial in place. See <a href="https://okkarzon.github.io/hikma-privacy/terms.html#subscriptions">subscription terms</a>.</p>
+
+  <h2 id="retained">Records that may remain</h2>
+  <p>Deleting a registered account in the app leaves separate store and RevenueCat records. Subscription and transaction records may be retained as needed to verify, restore or administer purchases, resolve disputes or comply with legal obligations. Google Play, Apple and RevenueCat may have different retention periods. You can <a href="#help">request deletion of billing identifiers and associated records</a>, subject to necessary retention.</p>
+  <p><strong>Reports of AI answers.</strong> Where reporting is available, each report you confirm contains the selected answer, your Firebase user ID and the submission and expiry times. It expires 30 days after the server receives it. You can <a href="#help">request earlier removal</a>. The server checks at startup and every 24 hours while running. The next successful check removes the report once it expires or Firebase confirms that its user ID has been deleted. Service interruptions can delay removal. A report made as a guest stays linked to the <a href="#guest">guest billing identity</a> when a registered account is deleted.</p>
+  <p>Crash reports, service logs, AI requests and quota records have separate retention periods. See <a href="index.html#retention">how long data is kept</a> in the privacy policy.</p>
+</main>
+<footer class="wrap">
+  <p>Deen Room · Delete your account</p>
+  <p>For help in Danish or English, email <a href="mailto:Hikma.service@outlook.com">Hikma.service@outlook.com</a>.</p>
+</footer>
 </body>
 </html>
